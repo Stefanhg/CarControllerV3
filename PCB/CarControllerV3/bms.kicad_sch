@@ -5,26 +5,4 @@
 	(uuid "d992b64a-4fa5-4a65-a62a-765af7a60a9c")
 	(paper "A4")
 	(lib_symbols)
-	(rectangle
-		(start -91.44 113.03)
-		(end -10.16 179.07)
-		(stroke
-			(width 0)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b9262095-602d-4f41-8d7b-5dc316dc0cb9")
-	)
-	(text "Isolated ground"
-		(exclude_from_sim no)
-		(at -40.894 122.174 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "6d6ef29b-8de7-4c82-9cc5-aad8d85e9bab")
-	)
 )

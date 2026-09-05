@@ -1244,9 +1244,10 @@
 				)
 			)
 			(property "Footprint" "footprints:SOIC254P960X420-4N"
-				(at 0 0 0)
+				(at 0.254 6.604 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1277,7 +1278,7 @@
 				)
 			)
 			(property "MF" "Sharp"
-				(at 0 0 0)
+				(at 0.254 9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1289,7 +1290,7 @@
 				)
 			)
 			(property "MAXIMUM_PACKAGE_HEIGHT" "4.2 mm"
-				(at 0 0 0)
+				(at 0.254 9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1301,7 +1302,7 @@
 				)
 			)
 			(property "Package" "None"
-				(at 0 0 0)
+				(at 0.254 9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1313,7 +1314,7 @@
 				)
 			)
 			(property "Price" "None"
-				(at 0 0 0)
+				(at 0.254 9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1325,7 +1326,7 @@
 				)
 			)
 			(property "Check_prices" "https://www.snapeda.com/parts/PC817X1NIP1B/Sharp/view-part/?ref=eda"
-				(at 0 0 0)
+				(at 0 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1337,7 +1338,7 @@
 				)
 			)
 			(property "STANDARD" "IPC-7351B"
-				(at 0 0 0)
+				(at 0 13.462 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1349,7 +1350,7 @@
 				)
 			)
 			(property "PARTREV" "October 12, 2016"
-				(at 0 0 0)
+				(at 0.254 9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1361,7 +1362,7 @@
 				)
 			)
 			(property "SnapEDA_Link" "https://www.snapeda.com/parts/PC817X1NIP1B/Sharp/view-part/?ref=snap"
-				(at 0 0 0)
+				(at 0.254 9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1373,7 +1374,7 @@
 				)
 			)
 			(property "MP" "PC817X1NIP1B"
-				(at 0 0 0)
+				(at 0.254 9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1385,7 +1386,7 @@
 				)
 			)
 			(property "Description_1" "\n                        \n                            Optoisolator Transistor Output - 1 Channel 4-SMD\n                        \n"
-				(at 0 0 0)
+				(at 0.254 9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1397,7 +1398,7 @@
 				)
 			)
 			(property "Availability" "In Stock"
-				(at 0 0 0)
+				(at 0.254 9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1409,7 +1410,7 @@
 				)
 			)
 			(property "MANUFACTURER" "SHARP"
-				(at 0 0 0)
+				(at 0.254 9.144 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1932,7 +1933,6 @@
 				(hide yes)
 			)
 			(pin_names
-				(offset 1.016)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -1943,37 +1943,26 @@
 			(property "Reference" "R"
 				(at 0 1.905 0)
 				(show_name no)
-				(do_not_autoplace no)
+				(do_not_autoplace yes)
 				(effects
 					(font
-						(size 1.143 1.143)
+						(size 1.27 1.27)
 					)
 				)
 			)
 			(property "Value" "1K"
 				(at 0 -1.905 0)
 				(show_name no)
-				(do_not_autoplace no)
+				(do_not_autoplace yes)
 				(effects
 					(font
-						(size 1.143 1.143)
+						(size 1.27 1.27)
 					)
 				)
 			)
 			(property "Footprint" "footprints:RC0402FR-RESC1005X40N"
-				(at 0.762 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 0.508 0.508)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
+				(at 0 -6.985 0)
+				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -1982,9 +1971,9 @@
 					)
 				)
 			)
-			(property "Description" "1K"
-				(at 0 0 0)
-				(show_name no)
+			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+				(at 0 -9.525 0)
+				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -1993,9 +1982,9 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Resistor,0402,50V,1%"
+			(property "Description" "Resistor 1K 1% 50V 62.5mW"
 				(at 0 0 0)
-				(show_name no)
+				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -2004,9 +1993,97 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*RESC1005X40N*"
-				(at 0 0 0)
-				(show_name no)
+			(property "Manufacturer" "Yageo"
+				(at 0 -13.335 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MFN" "Yageo"
+				(at 0 -14.2875 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC0402FR-071KL"
+				(at 0 -15.24 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "1%"
+				(at 0 -17.145 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 -19.05 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power Rating" "62.5mW"
+				(at 0 -20.955 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0402"
+				(at 0 -22.86 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Series" "RC0402FR"
+				(at 0 -24.765 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value Code" "1K"
+				(at 0 -26.67 0)
+				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -2105,7 +2182,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RC0603FR:RC0603FR-07100R"
+		(symbol "RC0603FR:RC0603FR-07100KL"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2120,17 +2197,17 @@
 			(property "Reference" "R"
 				(at 0 1.905 0)
 				(show_name no)
-				(do_not_autoplace no)
+				(do_not_autoplace yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "100R"
+			(property "Value" "100K"
 				(at 0 -1.905 0)
 				(show_name no)
-				(do_not_autoplace no)
+				(do_not_autoplace yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2139,7 +2216,7 @@
 			)
 			(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 				(at 0 -6.985 0)
-				(show_name no)
+				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -2148,9 +2225,9 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.farnell.com/datasheets/443971.pdf"
+			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 				(at 0 -9.525 0)
-				(show_name no)
+				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -2159,9 +2236,9 @@
 					)
 				)
 			)
-			(property "Description" "Resistor XXXX 0603 1%"
+			(property "Description" "Resistor 100K 1% 75V 100mW"
 				(at 0 0 0)
-				(show_name no)
+				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -2170,7 +2247,7 @@
 					)
 				)
 			)
-			(property "Voltage" "75V"
+			(property "Manufacturer" "Yageo"
 				(at 0 -13.335 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -2181,7 +2258,18 @@
 					)
 				)
 			)
-			(property "Tolerance" "1%"
+			(property "MFN" "Yageo"
+				(at 0 -14.2875 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC0603FR-07100KL"
 				(at 0 -15.24 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -2192,7 +2280,18 @@
 					)
 				)
 			)
-			(property "Power" "100mW"
+			(property "LCSC" "C14675"
+				(at 0 -30.48 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "1%"
 				(at 0 -17.145 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -2203,7 +2302,62 @@
 					)
 				)
 			)
-			(symbol "RC0603FR-07100R_1_0"
+			(property "Voltage Rating" "75V"
+				(at 0 -19.05 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power Rating" "100mW"
+				(at 0 -20.955 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 -22.86 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Series" "RC0603FR"
+				(at 0 -24.765 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value Code" "100K"
+				(at 0 -26.67 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RC0603FR-07100KL_1_0"
 				(polyline
 					(pts
 						(xy -2.54 -0.889) (xy -2.54 0.889)
@@ -2253,7 +2407,272 @@
 					)
 				)
 			)
-			(symbol "RC0603FR-07100R_1_1"
+			(symbol "RC0603FR-07100KL_1_1"
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "R1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "R2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RC0603FR:RC0603FR-07100RL"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "100R"
+				(at 0 -1.905 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
+				(at 0 -6.985 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+				(at 0 -9.525 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor 100R 1% 75V 100mW"
+				(at 0 0 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Yageo"
+				(at 0 -13.335 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MFN" "Yageo"
+				(at 0 -14.2875 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC0603FR-07100RL"
+				(at 0 -15.24 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C105588"
+				(at 0 -30.48 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "1%"
+				(at 0 -17.145 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "75V"
+				(at 0 -19.05 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power Rating" "100mW"
+				(at 0 -20.955 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 -22.86 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Series" "RC0603FR"
+				(at 0 -24.765 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value Code" "100R"
+				(at 0 -26.67 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RC0603FR-07100RL_1_0"
+				(polyline
+					(pts
+						(xy -2.54 -0.889) (xy -2.54 0.889)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -0.889) (xy 2.54 -0.889)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0.889) (xy -2.54 0.889)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -0.889) (xy 2.54 0.889)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RC0603FR-07100RL_1_1"
 				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
@@ -2327,7 +2746,7 @@
 			)
 			(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 				(at 0 -6.985 0)
-				(show_name no)
+				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -2336,9 +2755,9 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.farnell.com/datasheets/443971.pdf"
+			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 				(at 0 -9.525 0)
-				(show_name no)
+				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -2347,9 +2766,9 @@
 					)
 				)
 			)
-			(property "Description" "Resistor XXXX 0603 1%"
+			(property "Description" "Resistor 10K 1% 75V 100mW"
 				(at 0 0 0)
-				(show_name no)
+				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -2358,7 +2777,7 @@
 					)
 				)
 			)
-			(property "Voltage" "75V"
+			(property "Manufacturer" "Yageo"
 				(at 0 -13.335 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -2369,7 +2788,18 @@
 					)
 				)
 			)
-			(property "Tolerance" "1%"
+			(property "MFN" "Yageo"
+				(at 0 -14.2875 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC0603FR-0710KL"
 				(at 0 -15.24 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -2380,8 +2810,74 @@
 					)
 				)
 			)
-			(property "Power" "100mW"
+			(property "LCSC" "C98220"
+				(at 0 -30.48 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "1%"
 				(at 0 -17.145 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "75V"
+				(at 0 -19.05 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power Rating" "100mW"
+				(at 0 -20.955 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 -22.86 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Series" "RC0603FR"
+				(at 0 -24.765 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value Code" "10K"
+				(at 0 -26.67 0)
 				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2481,194 +2977,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RC0603FR:RC0603FR-0722KL"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "22K"
-				(at 0 -1.905 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "footprints:"
-				(at 0 -6.985 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.farnell.com/datasheets/443971.pdf"
-				(at 0 -9.525 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor XXXX 0603 1%"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Voltage" "75V"
-				(at 0 -13.335 0)
-				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Tolerance" "1%"
-				(at 0 -15.24 0)
-				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Power" "100mW"
-				(at 0 -17.145 0)
-				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "RC0603FR-0722KL_1_0"
-				(polyline
-					(pts
-						(xy -2.54 -0.889) (xy -2.54 0.889)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.889) (xy 2.54 -0.889)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0.889) (xy -2.54 0.889)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -0.889) (xy 2.54 0.889)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "RC0603FR-0722KL_1_1"
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "R1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "R2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "RC0603FR:RC0603FR-072K7L"
 			(pin_numbers
 				(hide yes)
@@ -2684,7 +2992,7 @@
 			(property "Reference" "R"
 				(at 0 1.905 0)
 				(show_name no)
-				(do_not_autoplace no)
+				(do_not_autoplace yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2694,16 +3002,16 @@
 			(property "Value" "2.7K"
 				(at 0 -1.905 0)
 				(show_name no)
-				(do_not_autoplace no)
+				(do_not_autoplace yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" "footprints:"
+			(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 				(at 0 -6.985 0)
-				(show_name no)
+				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -2712,9 +3020,9 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.farnell.com/datasheets/443971.pdf"
+			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 				(at 0 -9.525 0)
-				(show_name no)
+				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -2723,9 +3031,9 @@
 					)
 				)
 			)
-			(property "Description" "Resistor XXXX 0603 1%"
+			(property "Description" "Resistor 2.7K 1% 75V 100mW"
 				(at 0 0 0)
-				(show_name no)
+				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -2734,7 +3042,7 @@
 					)
 				)
 			)
-			(property "Voltage" "75V"
+			(property "Manufacturer" "Yageo"
 				(at 0 -13.335 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -2745,7 +3053,18 @@
 					)
 				)
 			)
-			(property "Tolerance" "1%"
+			(property "MFN" "Yageo"
+				(at 0 -14.2875 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC0603FR-072K7L"
 				(at 0 -15.24 0)
 				(show_name yes)
 				(do_not_autoplace no)
@@ -2756,8 +3075,74 @@
 					)
 				)
 			)
-			(property "Power" "100mW"
+			(property "LCSC" "C114612"
+				(at 0 -30.48 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "1%"
 				(at 0 -17.145 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "75V"
+				(at 0 -19.05 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power Rating" "100mW"
+				(at 0 -20.955 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 -22.86 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Series" "RC0603FR"
+				(at 0 -24.765 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value Code" "2K7"
+				(at 0 -26.67 0)
 				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2857,7 +3242,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RC0603FR:RC0603_N.M."
+		(symbol "RC1206:RC1206FR-0722KL"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2872,25 +3257,25 @@
 			(property "Reference" "R"
 				(at 0 1.905 0)
 				(show_name no)
-				(do_not_autoplace no)
+				(do_not_autoplace yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "N.M."
+			(property "Value" "22K"
 				(at 0 -1.905 0)
 				(show_name no)
-				(do_not_autoplace no)
+				(do_not_autoplace yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" "footprints:"
-				(at 0.254 -4.064 0)
+			(property "Footprint" "footprints:RC1206FR-RESC3116X65N"
+				(at 0 -6.985 0)
 				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2900,31 +3285,64 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.farnell.com/datasheets/443971.pdf"
+			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 				(at 0 -9.525 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor XXXX 0603 1%"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Voltage" "75V"
-				(at 0 -8.001 0)
 				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor 22K 1% 200V 250mW"
+				(at 0 0 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Yageo"
+				(at 0 -13.335 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MFN" "Yageo"
+				(at 0 -14.2875 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC1206FR-0722KL"
+				(at 0 -15.24 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C114942"
+				(at 0 -30.48 0)
+				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -2934,7 +3352,7 @@
 				)
 			)
 			(property "Tolerance" "1%"
-				(at 0 -6.096 0)
+				(at 0 -17.145 0)
 				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2944,8 +3362,8 @@
 					)
 				)
 			)
-			(property "Power" "100mW"
-				(at 0 -9.906 0)
+			(property "Voltage Rating" "200V"
+				(at 0 -19.05 0)
 				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2955,7 +3373,51 @@
 					)
 				)
 			)
-			(symbol "RC0603_N.M._1_0"
+			(property "Power Rating" "250mW"
+				(at 0 -20.955 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "1206"
+				(at 0 -22.86 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Series" "RC1206FR"
+				(at 0 -24.765 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value Code" "22K"
+				(at 0 -26.67 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RC1206FR-0722KL_1_0"
 				(polyline
 					(pts
 						(xy -2.54 -0.889) (xy -2.54 0.889)
@@ -3005,7 +3467,261 @@
 					)
 				)
 			)
-			(symbol "RC0603_N.M._1_1"
+			(symbol "RC1206FR-0722KL_1_1"
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "R1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "R2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RC1206:RC1206_N.M."
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "N.M."
+				(at 0 -1.905 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "footprints:RC1206FR-RESC3116X65N"
+				(at 0 -6.985 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+				(at 0 -9.525 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "No mount resistor"
+				(at 0 0 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Yageo"
+				(at 0 -13.335 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MFN" "Yageo"
+				(at 0 -14.2875 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "N.M."
+				(at 0 -15.24 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "1%"
+				(at 0 -17.145 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "200V"
+				(at 0 -19.05 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power Rating" "250mW"
+				(at 0 -20.955 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "1206"
+				(at 0 -22.86 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Series" "RC1206FR"
+				(at 0 -24.765 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value Code" "N.M."
+				(at 0 -26.67 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RC1206_N.M._1_0"
+				(polyline
+					(pts
+						(xy -2.54 -0.889) (xy -2.54 0.889)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -0.889) (xy 2.54 -0.889)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0.889) (xy -2.54 0.889)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -0.889) (xy 2.54 0.889)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RC1206_N.M._1_1"
 				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
@@ -3416,7 +4132,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
+				(at 6.858 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3458,7 +4174,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+48V\""
+			(property "Description" "Power symbol creates a global label with name \"+LV\""
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4002,7 +4718,7 @@
 		)
 		(uuid "b109335e-3334-4be7-9462-b3b88d084d5e")
 	)
-	(text "Shunt+ 200A/60mV\nshunt- connected to the battery negative terminal.\nM-of the engine control (connected to the reversing gun), input\nCLIM +, current limiting output +, to the motor controller input speed potentiometer\nCLIM - current limiting output - to the motor controller input speed potentiometer\nCoding PIN"
+	(text "Shunt+ 200A/60mV\nshunt- connected to the battery negative terminal.\nM- of the engine control (connected to the reversing gun), input\nCLIM +, current limiting output +, to the motor controller input speed potentiometer\nCLIM - current limiting output - to the motor controller input speed potentiometer\nCoding PIN"
 		(exclude_from_sim no)
 		(at 59.182 36.322 0)
 		(effects
@@ -4054,6 +4770,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1c8e82b8-8727-4137-b5fc-dff114a44e63")
+	)
+	(junction
+		(at 226.06 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1fed5e60-9714-445d-806c-5aba87b0c4e3")
 	)
 	(junction
 		(at 170.18 41.91)
@@ -4182,12 +4904,6 @@
 		(uuid "c5dc4a7b-12b3-43c8-b3ef-f3fd066773b5")
 	)
 	(junction
-		(at 226.06 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c66e5872-9696-482a-bb92-3864f9dcff92")
-	)
-	(junction
 		(at 115.57 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4222,6 +4938,22 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd57319d-f0ed-406e-9647-fcbd329862c3")
+	)
+	(no_connect
+		(at 142.24 124.46)
+		(uuid "0faaec98-bfc8-4f2f-b8ea-1f5c858980f1")
+	)
+	(no_connect
+		(at 156.21 41.91)
+		(uuid "2a005c49-d9e3-4198-bba4-e0afd0ed26eb")
+	)
+	(no_connect
+		(at 92.71 110.49)
+		(uuid "c2896caf-93b4-4ed7-956e-75343384d06b")
+	)
+	(no_connect
+		(at 77.47 110.49)
+		(uuid "ccfdefb6-3ff0-4dbe-883e-cb5661468ef1")
 	)
 	(wire
 		(pts
@@ -4333,16 +5065,6 @@
 		)
 		(uuid "07ea0f16-4968-433e-9753-2a724f09bf76")
 	)
-	(polyline
-		(pts
-			(xy 143.51 123.19) (xy 140.97 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b25646b-d731-4cef-8e6a-71a94e6dd1aa")
-	)
 	(wire
 		(pts
 			(xy 231.14 31.75) (xy 234.95 31.75)
@@ -4422,26 +5144,6 @@
 			(type default)
 		)
 		(uuid "170407fe-5f32-4e4a-9f9b-63098a34c08e")
-	)
-	(polyline
-		(pts
-			(xy 143.51 125.73) (xy 140.97 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17c79189-9bc8-4b51-bde8-cdca4a46f6a8")
-	)
-	(polyline
-		(pts
-			(xy 157.48 40.64) (xy 154.94 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1956cd31-2c2d-4eca-a306-0da3c8a008a1")
 	)
 	(wire
 		(pts
@@ -4525,6 +5227,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 176.53) (xy 129.54 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e9f2d9d-2b4f-4995-ad12-207060cf87da")
+	)
+	(wire
+		(pts
 			(xy 218.44 127) (xy 218.44 129.54)
 		)
 		(stroke
@@ -4582,16 +5294,6 @@
 			(type default)
 		)
 		(uuid "36f3f961-46ad-4d2a-8c4c-677fc9bdaef5")
-	)
-	(polyline
-		(pts
-			(xy 157.48 43.18) (xy 154.94 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3733c56c-6dc2-470a-9158-fcb758741d42")
 	)
 	(wire
 		(pts
@@ -5565,7 +6267,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 176.53) (xy 100.33 176.53)
+			(xy 96.52 176.53) (xy 101.6 176.53)
 		)
 		(stroke
 			(width 0)
@@ -6005,16 +6707,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 176.53) (xy 110.49 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7bb6fc4-4ec9-4f17-9681-e4af4bf196f6")
-	)
-	(wire
-		(pts
 			(xy 215.9 45.72) (xy 215.9 62.23)
 		)
 		(stroke
@@ -6022,6 +6714,16 @@
 			(type default)
 		)
 		(uuid "f7c5d709-b838-44d4-81d0-f5314b51d477")
+	)
+	(wire
+		(pts
+			(xy 111.76 176.53) (xy 114.3 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f87d297f-d038-4ebf-929f-02dc8d8bbed0")
 	)
 	(wire
 		(pts
@@ -6338,7 +7040,7 @@
 		)
 	)
 	(symbol
-		(lib_id "RC0603FR:RC0603FR-07100R")
+		(lib_id "RC0603FR:RC0603FR-07100RL")
 		(at 226.06 31.75 0)
 		(unit 1)
 		(body_style 1)
@@ -6368,7 +7070,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+		(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 			(at 226.06 38.735 0)
 			(hide yes)
 			(show_name no)
@@ -6427,6 +7129,105 @@
 			(at 226.06 48.895 0)
 			(hide yes)
 			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 226.06 45.085 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 226.06 46.0375 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100RL"
+			(at 226.06 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C105588"
+			(at 226.06 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "75V"
+			(at 226.06 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" "100mW"
+			(at 226.06 52.705 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 226.06 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "RC0603FR"
+			(at 226.06 56.515 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value Code" "100R"
+			(at 226.06 58.42 0)
+			(hide yes)
+			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -6559,7 +7360,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 119.38 131.318 0)
 			(hide yes)
 			(show_name no)
@@ -6637,7 +7438,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 107.95 128.778 0)
 			(hide yes)
 			(show_name no)
@@ -6716,7 +7517,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 158.75 121.158 0)
 			(hide yes)
 			(show_name no)
@@ -6756,118 +7557,6 @@
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
 					(reference "TP51")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "RC0603FR:RC0603_N.M.")
-		(at 212.09 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0b101472-fe2e-4a5a-a9d0-2e1de386b3e8")
-		(property "Reference" "R36"
-			(at 212.09 125.095 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "N.M."
-			(at 212.09 128.905 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
-			(at 212.344 131.064 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.farnell.com/datasheets/443971.pdf"
-			(at 212.09 136.525 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor XXXX 0603 1%"
-			(at 212.09 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "75V"
-			(at 212.09 135.001 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 212.09 133.096 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "100mW"
-			(at 212.09 136.906 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "bb738dc7-2230-4960-a43d-1e6bd54d089c")
-		)
-		(pin "1"
-			(uuid "345a6335-b509-4662-90db-170fc3a0018d")
-		)
-		(instances
-			(project "CarControllerV3"
-				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
-					(reference "R36")
 					(unit 1)
 				)
 			)
@@ -6984,7 +7673,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 158.75 133.858 0)
 			(hide yes)
 			(show_name no)
@@ -7148,7 +7837,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 182.88 41.148 0)
 			(hide yes)
 			(show_name no)
@@ -7448,7 +8137,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 182.88 33.528 0)
 			(hide yes)
 			(show_name no)
@@ -7610,7 +8299,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+		(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 			(at 198.12 120.015 0)
 			(hide yes)
 			(show_name no)
@@ -7621,7 +8310,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.farnell.com/datasheets/443971.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 198.12 122.555 0)
 			(hide yes)
 			(show_name no)
@@ -7632,21 +8321,10 @@
 				)
 			)
 		)
-		(property "Description" "Resistor XXXX 0603 1%"
+		(property "Description" "Resistor 2.7K 1% 75V 100mW"
 			(at 198.12 113.03 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "75V"
-			(at 198.12 126.365 0)
-			(hide yes)
-			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -7665,10 +8343,98 @@
 				)
 			)
 		)
-		(property "Power" "100mW"
-			(at 198.12 130.175 0)
+		(property "Manufacturer" "Yageo"
+			(at 198.12 126.365 0)
 			(hide yes)
-			(show_name yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 198.12 127.3175 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-072K7L"
+			(at 198.12 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114612"
+			(at 198.12 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "75V"
+			(at 198.12 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" "100mW"
+			(at 198.12 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 198.12 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "RC0603FR"
+			(at 198.12 137.795 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value Code" "2K7"
+			(at 198.12 139.7 0)
+			(hide yes)
+			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -7686,118 +8452,6 @@
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
 					(reference "R17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "RC0603FR:RC0603_N.M.")
-		(at 147.32 148.59 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "34ae03a0-f6fd-4a4f-99b5-060f4ba1d027")
-		(property "Reference" "R67"
-			(at 150.622 147.828 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "N.M."
-			(at 150.622 149.86 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
-			(at 151.384 148.336 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.farnell.com/datasheets/443971.pdf"
-			(at 156.845 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor XXXX 0603 1%"
-			(at 147.32 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "75V"
-			(at 155.321 148.59 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 153.416 148.59 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "100mW"
-			(at 157.226 148.59 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "65373fd9-20bc-44d6-84de-d5e01d2ceb73")
-		)
-		(pin "1"
-			(uuid "624ee710-b67f-42ce-bc7d-4e9c22fb79bc")
-		)
-		(instances
-			(project "CarControllerV3"
-				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
-					(reference "R67")
 					(unit 1)
 				)
 			)
@@ -7837,7 +8491,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 158.75 126.238 0)
 			(hide yes)
 			(show_name no)
@@ -7883,7 +8537,7 @@
 		)
 	)
 	(symbol
-		(lib_id "RC0603FR:RC0603FR-07100R")
+		(lib_id "RC0603FR:RC0603FR-07100RL")
 		(at 226.06 19.05 0)
 		(unit 1)
 		(body_style 1)
@@ -7913,7 +8567,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+		(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 			(at 226.06 26.035 0)
 			(hide yes)
 			(show_name no)
@@ -7979,6 +8633,105 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 226.06 32.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 226.06 33.3375 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100RL"
+			(at 226.06 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C105588"
+			(at 226.06 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "75V"
+			(at 226.06 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" "100mW"
+			(at 226.06 40.005 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 226.06 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "RC0603FR"
+			(at 226.06 43.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value Code" "100R"
+			(at 226.06 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ecf6f3d0-7ba8-4d45-aa90-7722c447afbc")
 		)
@@ -8028,7 +8781,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 182.88 30.988 0)
 			(hide yes)
 			(show_name no)
@@ -8107,7 +8860,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 182.88 38.608 0)
 			(hide yes)
 			(show_name no)
@@ -8352,8 +9105,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "SHARP"
-			(at 88.9 179.07 0)
+		(property "Manufacturer" "SHARP"
+			(at 88.646 169.926 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8397,7 +9150,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a80ffc0-3657-48d4-8bf3-6b5d12d20470")
-		(property "Reference" "K1"
+		(property "Reference" "REL1"
 			(at 210.566 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8477,8 +9230,197 @@
 		(instances
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
-					(reference "K1")
+					(reference "REL1")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC1206:RC1206FR-0722KL")
+		(at 106.68 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c49e222-562d-436a-a331-f8d1df74fdbd")
+		(property "Reference" "R6"
+			(at 106.68 174.625 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22K"
+			(at 106.68 178.435 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprints:RC1206FR-RESC3116X65N"
+			(at 106.68 183.515 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 106.68 186.055 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor 22K 1% 200V 250mW"
+			(at 106.68 176.53 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 106.68 189.865 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC1206FR-0722KL"
+			(at 106.68 191.77 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114942"
+			(at 106.68 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 106.68 193.675 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "200V"
+			(at 106.68 195.58 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" "250mW"
+			(at 106.68 197.485 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
+			(at 106.68 199.39 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "RC1206FR"
+			(at 106.68 201.295 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value Code" "22K"
+			(at 106.68 203.2 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 106.68 190.8175 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "40318c1e-1beb-4643-b350-3d50880c4984")
+		)
+		(pin "1"
+			(uuid "6805467e-a671-47d4-949e-44f5c28a9f8a")
+		)
+		(instances
+			(project "CarControllerV3"
+				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
+					(reference "R6")
+					(unit 1)
 				)
 			)
 		)
@@ -8514,7 +9456,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+		(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 			(at 198.12 104.775 0)
 			(hide yes)
 			(show_name no)
@@ -8525,7 +9467,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.farnell.com/datasheets/443971.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 198.12 107.315 0)
 			(hide yes)
 			(show_name no)
@@ -8536,21 +9478,10 @@
 				)
 			)
 		)
-		(property "Description" "Resistor XXXX 0603 1%"
+		(property "Description" "Resistor 2.7K 1% 75V 100mW"
 			(at 198.12 97.79 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "75V"
-			(at 198.12 111.125 0)
-			(hide yes)
-			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -8569,10 +9500,98 @@
 				)
 			)
 		)
-		(property "Power" "100mW"
-			(at 198.12 114.935 0)
+		(property "Manufacturer" "Yageo"
+			(at 198.12 111.125 0)
 			(hide yes)
-			(show_name yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 198.12 112.0775 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-072K7L"
+			(at 198.12 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114612"
+			(at 198.12 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "75V"
+			(at 198.12 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" "100mW"
+			(at 198.12 118.745 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 198.12 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "RC0603FR"
+			(at 198.12 122.555 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value Code" "2K7"
+			(at 198.12 124.46 0)
+			(hide yes)
+			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -8628,7 +9647,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 138.43 28.448 0)
 			(hide yes)
 			(show_name no)
@@ -8707,7 +9726,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 182.88 36.068 0)
 			(hide yes)
 			(show_name no)
@@ -8785,7 +9804,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 107.95 126.238 0)
 			(hide yes)
 			(show_name no)
@@ -8940,7 +9959,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 138.43 36.068 0)
 			(hide yes)
 			(show_name no)
@@ -9017,7 +10036,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RC0603FR:RC0603FR-RESC1608X60N"
+		(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 			(at 233.045 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9028,7 +10047,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.farnell.com/datasheets/443971.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 235.585 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9039,21 +10058,10 @@
 				)
 			)
 		)
-		(property "Description" "Resistor XXXX 0603 1%"
+		(property "Description" "Resistor 10K 1% 75V 100mW"
 			(at 226.06 91.44 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "75V"
-			(at 239.395 91.44 0)
-			(hide yes)
-			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -9072,10 +10080,98 @@
 				)
 			)
 		)
-		(property "Power" "100mW"
-			(at 243.205 91.44 0)
+		(property "Manufacturer" "Yageo"
+			(at 239.395 91.44 0)
 			(hide yes)
-			(show_name yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 240.3475 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 241.3 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
+			(at 256.54 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "75V"
+			(at 245.11 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" "100mW"
+			(at 247.015 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 248.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "RC0603FR"
+			(at 250.825 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value Code" "10K"
+			(at 252.73 91.44 0)
+			(hide yes)
+			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -9132,7 +10228,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 158.75 128.778 0)
 			(hide yes)
 			(show_name no)
@@ -9188,7 +10284,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "72049e0f-9577-432b-b580-8480e112eca6")
-		(property "Reference" "#PWR0191"
+		(property "Reference" "#PWR191"
 			(at 121.92 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -9248,7 +10344,185 @@
 		(instances
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
-					(reference "#PWR0191")
+					(reference "#PWR191")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC1206:RC1206_N.M.")
+		(at 212.09 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "741db07f-8f1c-4c33-a51e-56770ee10f2f")
+		(property "Reference" "R4"
+			(at 212.344 125.222 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "N.M."
+			(at 212.344 129.032 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprints:RC1206FR-RESC3116X65N"
+			(at 212.09 133.985 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 212.09 136.525 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "No mount resistor"
+			(at 212.09 127 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 212.09 140.335 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 212.09 141.2875 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "N.M."
+			(at 212.09 142.24 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 212.09 144.145 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "200V"
+			(at 212.09 146.05 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" "250mW"
+			(at 212.09 147.955 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
+			(at 212.09 149.86 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "RC1206FR"
+			(at 212.09 151.765 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value Code" "N.M."
+			(at 212.09 153.67 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "179b36e7-5ae5-4fe1-9eb1-a5c6a7a32f85")
+		)
+		(pin "1"
+			(uuid "9e7cf000-2d32-42dc-92e5-c6ea9d6fef89")
+		)
+		(instances
+			(project "CarControllerV3"
+				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -9287,7 +10561,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 119.38 133.858 0)
 			(hide yes)
 			(show_name no)
@@ -9364,7 +10638,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RC0603FR:RC0603FR-RESC1608X60N"
+		(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 			(at 239.395 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9375,7 +10649,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.farnell.com/datasheets/443971.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 241.935 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9386,21 +10660,10 @@
 				)
 			)
 		)
-		(property "Description" "Resistor XXXX 0603 1%"
+		(property "Description" "Resistor 10K 1% 75V 100mW"
 			(at 232.41 91.44 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "75V"
-			(at 245.745 91.44 0)
-			(hide yes)
-			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -9419,10 +10682,98 @@
 				)
 			)
 		)
-		(property "Power" "100mW"
-			(at 249.555 91.44 0)
+		(property "Manufacturer" "Yageo"
+			(at 245.745 91.44 0)
 			(hide yes)
-			(show_name yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 246.6975 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 247.65 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
+			(at 262.89 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "75V"
+			(at 251.46 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" "100mW"
+			(at 253.365 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 255.27 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "RC0603FR"
+			(at 257.175 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value Code" "10K"
+			(at 259.08 91.44 0)
+			(hide yes)
+			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -9555,7 +10906,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 119.38 123.698 0)
 			(hide yes)
 			(show_name no)
@@ -9634,7 +10985,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 158.75 131.318 0)
 			(hide yes)
 			(show_name no)
@@ -9956,8 +11307,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "SHARP"
-			(at 214.63 115.57 0)
+		(property "Manufacturer" "SHARP"
+			(at 214.884 106.426 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10145,6 +11496,184 @@
 		)
 	)
 	(symbol
+		(lib_id "RC1206:RC1206_N.M.")
+		(at 147.32 148.59 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b6d8579-4bda-43f5-943f-bf35ce155a4b")
+		(property "Reference" "R3"
+			(at 150.114 148.336 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "N.M."
+			(at 150.622 150.114 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprints:RC1206FR-RESC3116X65N"
+			(at 154.305 148.59 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 156.845 148.59 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "No mount resistor"
+			(at 147.32 148.59 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 160.655 148.59 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 161.6075 148.59 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "N.M."
+			(at 162.56 148.59 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 164.465 148.59 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "200V"
+			(at 166.37 148.59 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" "250mW"
+			(at 168.275 148.59 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
+			(at 170.18 148.59 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "RC1206FR"
+			(at 172.085 148.59 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value Code" "N.M."
+			(at 173.99 148.59 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "89224c16-b774-47c9-bb44-308d4cc475d2")
+		)
+		(pin "1"
+			(uuid "3368cdd3-bf35-463e-89e6-97430b7f6e6c")
+		)
+		(instances
+			(project "CarControllerV3"
+				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "RC0402FR:RC0402FR-071KL")
 		(at 262.89 22.86 0)
 		(unit 1)
@@ -10175,7 +11704,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RC0402FR:RC0402FR-RESC1005X40N"
+		(property "Footprint" "footprints:RC0402FR-RESC1005X40N"
 			(at 263.652 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -10186,7 +11715,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 262.89 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -10197,8 +11726,107 @@
 				)
 			)
 		)
-		(property "Description" "1K"
+		(property "Description" "Resistor 1K 1% 50V 62.5mW"
 			(at 262.89 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 262.89 36.195 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 262.89 37.1475 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071KL"
+			(at 262.89 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 262.89 40.005 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 262.89 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" "62.5mW"
+			(at 262.89 43.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 262.89 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "RC0402FR"
+			(at 262.89 47.625 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value Code" "1K"
+			(at 262.89 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10234,7 +11862,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5ee7bd6-36f3-4740-a6bd-33b43190d1dd")
-		(property "Reference" "#PWR0119"
+		(property "Reference" "#PWR119"
 			(at 147.32 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10294,7 +11922,7 @@
 		(instances
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
-					(reference "#PWR0119")
+					(reference "#PWR119")
 					(unit 1)
 				)
 			)
@@ -10500,8 +12128,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "SHARP"
-			(at 247.65 25.4 0)
+		(property "Manufacturer" "SHARP"
+			(at 247.396 16.256 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10566,7 +12194,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 138.43 38.608 0)
 			(hide yes)
 			(show_name no)
@@ -10644,7 +12272,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 138.43 30.988 0)
 			(hide yes)
 			(show_name no)
@@ -10690,7 +12318,7 @@
 		)
 	)
 	(symbol
-		(lib_id "RC0603FR:RC0603FR-0710KL")
+		(lib_id "RC0603FR:RC0603FR-07100KL")
 		(at 76.2 168.91 90)
 		(unit 1)
 		(body_style 1)
@@ -10710,8 +12338,8 @@
 				)
 			)
 		)
-		(property "Value" "10K"
-			(at 79.756 169.926 90)
+		(property "Value" "100K"
+			(at 80.264 169.672 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -10720,10 +12348,10 @@
 				)
 			)
 		)
-		(property "Footprint" "RC0603FR:RC0603FR-RESC1608X60N"
+		(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 			(at 83.185 168.91 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -10731,10 +12359,10 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.farnell.com/datasheets/443971.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 85.725 168.91 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -10742,19 +12370,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor XXXX 0603 1%"
+		(property "Description" "Resistor 100K 1% 75V 100mW"
 			(at 76.2 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "75V"
-			(at 89.535 168.91 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -10765,7 +12382,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 91.44 168.91 0)
+			(at 93.345 168.91 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -10775,10 +12392,98 @@
 				)
 			)
 		)
-		(property "Power" "100mW"
-			(at 93.345 168.91 0)
+		(property "Manufacturer" "Yageo"
+			(at 89.535 168.91 0)
 			(hide yes)
-			(show_name yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 90.4875 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 91.44 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14675"
+			(at 106.68 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "75V"
+			(at 95.25 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" "100mW"
+			(at 97.155 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 99.06 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "RC0603FR"
+			(at 100.965 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value Code" "100K"
+			(at 102.87 168.91 0)
+			(hide yes)
+			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -10813,7 +12518,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb893564-2e26-4aca-8926-9b6613bc87c5")
-		(property "Reference" "K3"
+		(property "Reference" "REL3"
 			(at 71.12 102.616 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10893,120 +12598,8 @@
 		(instances
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
-					(reference "K3")
+					(reference "REL3")
 					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "RC0603FR:RC0603FR-0722KL")
-		(at 105.41 176.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bc8444e0-0090-4912-9b7b-9e7b360b92e3")
-		(property "Reference" "R7"
-			(at 105.41 174.625 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "22K"
-			(at 105.41 178.435 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
-			(at 105.41 183.515 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.farnell.com/datasheets/443971.pdf"
-			(at 105.41 186.055 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor XXXX 0603 1%"
-			(at 105.41 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "75V"
-			(at 105.41 189.865 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 105.41 191.77 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "100mW"
-			(at 105.41 193.675 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "53583e54-f9c2-4e86-a94c-27d287ef311e")
-		)
-		(pin "2"
-			(uuid "3c1a1253-e186-4fb8-8fc4-8803d1191f76")
-		)
-		(instances
-			(project "CarControllerV3"
-				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
-					(reference "R7")
-					(unit 1)
 				)
 			)
 		)
@@ -11287,8 +12880,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "SHARP"
-			(at 214.63 100.33 0)
+		(property "Manufacturer" "SHARP"
+			(at 214.884 91.186 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11353,7 +12946,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 138.43 33.528 0)
 			(hide yes)
 			(show_name no)
@@ -11486,7 +13079,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df0ffd0a-4437-458f-ae95-d4ed12e269ab")
-		(property "Reference" "K4"
+		(property "Reference" "REL4"
 			(at 74.168 139.446 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11566,7 +13159,7 @@
 		(instances
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
-					(reference "K4")
+					(reference "REL4")
 					(unit 1)
 				)
 			)
@@ -11583,7 +13176,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0ee276b-93e5-40b7-b14b-1d68644bd337")
-		(property "Reference" "K4"
+		(property "Reference" "REL4"
 			(at 56.134 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11663,7 +13256,7 @@
 		(instances
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
-					(reference "K4")
+					(reference "REL4")
 					(unit 2)
 				)
 			)
@@ -11702,7 +13295,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "testpoints:testpoints-B1_6"
+		(property "Footprint" "footprints:testpoints-B1_6"
 			(at 119.38 121.158 0)
 			(hide yes)
 			(show_name no)
@@ -11758,7 +13351,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e2937493-26d1-4803-9748-618098c8ac20")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR10"
 			(at 92.71 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11801,7 +13394,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+48V\""
+		(property "Description" "Power symbol creates a global label with name \"+LV\""
 			(at 92.71 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -11818,7 +13411,196 @@
 		(instances
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
-					(reference "#PWR010")
+					(reference "#PWR10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC1206:RC1206FR-0722KL")
+		(at 119.38 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e726af08-0500-4848-8faa-572922e1dadb")
+		(property "Reference" "R7"
+			(at 119.38 174.625 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22K"
+			(at 119.38 178.435 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprints:RC1206FR-RESC3116X65N"
+			(at 119.38 183.515 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 119.38 186.055 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor 22K 1% 200V 250mW"
+			(at 119.38 176.53 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 119.38 189.865 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC1206FR-0722KL"
+			(at 119.38 191.77 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114942"
+			(at 119.38 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 119.38 193.675 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "200V"
+			(at 119.38 195.58 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" "250mW"
+			(at 119.38 197.485 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
+			(at 119.38 199.39 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "RC1206FR"
+			(at 119.38 201.295 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value Code" "22K"
+			(at 119.38 203.2 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 119.38 190.8175 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "067f8f4c-88f0-4484-9042-d48b9da97826")
+		)
+		(pin "1"
+			(uuid "733ffb9a-863c-46b1-a15c-e4fa58aaa3cb")
+		)
+		(instances
+			(project "CarControllerV3"
+				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -11848,7 +13630,7 @@
 			)
 		)
 		(property "Value" "649012227222"
-			(at 159.67 26.99 0)
+			(at 154.178 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12057,7 +13839,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef4881dc-cf0a-4135-bc8a-848f7aeb4e78")
-		(property "Reference" "K3"
+		(property "Reference" "REL3"
 			(at 86.106 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12137,7 +13919,7 @@
 		(instances
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
-					(reference "K3")
+					(reference "REL3")
 					(unit 1)
 				)
 			)
@@ -12232,7 +14014,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fdbc92d6-c2d6-4345-ba4e-2a44133dd0dc")
-		(property "Reference" "K1"
+		(property "Reference" "REL1"
 			(at 194.056 57.658 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12312,7 +14094,7 @@
 		(instances
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931"
-					(reference "K1")
+					(reference "REL1")
 					(unit 1)
 				)
 			)

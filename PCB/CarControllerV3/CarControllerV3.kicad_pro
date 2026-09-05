@@ -261,7 +261,36 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_not_connected|1422400|1244600|ba5d7d1a-47f3-4bc2-9410-4684a686edac|00000000-0000-0000-0000-000000000000|/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931|/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931|",
+        "Indication pin"
+      ],
+      [
+        "pin_not_connected|1549400|1282700|cf307006-e6b4-479f-8767-6900766cdd16|00000000-0000-0000-0000-000000000000|/20b300f4-611e-48a6-aaa6-9033662ecd14/22cef698-fb88-4fc6-a125-000c663b3c9f|/20b300f4-611e-48a6-aaa6-9033662ecd14/22cef698-fb88-4fc6-a125-000c663b3c9f|",
+        ""
+      ],
+      [
+        "pin_not_connected|1549400|495300|919a6139-0ad3-4eef-9afe-adb8f8b8acee|00000000-0000-0000-0000-000000000000|/20b300f4-611e-48a6-aaa6-9033662ecd14/22cef698-fb88-4fc6-a125-000c663b3c9f|/20b300f4-611e-48a6-aaa6-9033662ecd14/22cef698-fb88-4fc6-a125-000c663b3c9f|",
+        ""
+      ],
+      [
+        "pin_not_connected|1562100|419100|2b7aef56-b117-4a26-94ad-2cf93b865d21|00000000-0000-0000-0000-000000000000|/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931|/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931|",
+        "Identication pin"
+      ],
+      [
+        "pin_not_connected|1651000|596900|a6532b11-5757-4f64-be65-fd991dcc0075|00000000-0000-0000-0000-000000000000|/20b300f4-611e-48a6-aaa6-9033662ecd14/22cef698-fb88-4fc6-a125-000c663b3c9f|/20b300f4-611e-48a6-aaa6-9033662ecd14/22cef698-fb88-4fc6-a125-000c663b3c9f|",
+        "Unused"
+      ],
+      [
+        "pin_not_connected|774700|1104900|4c7ca644-ed91-4c4f-ae61-85cff4c4101a|00000000-0000-0000-0000-000000000000|/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931|/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931|",
+        "Intentional"
+      ],
+      [
+        "pin_not_connected|927100|1104900|3abb2903-4b0f-4a8d-a154-ada22aa0ab96|00000000-0000-0000-0000-000000000000|/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931|/20b300f4-611e-48a6-aaa6-9033662ecd14/d785dd71-c592-40b5-9be3-c3c0a46fe931|",
+        "Intentional"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -469,8 +498,8 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
-      "power_pin_not_driven": "error",
+      "pin_to_pin": "error",
+      "power_pin_not_driven": "ignore",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
@@ -593,12 +622,258 @@
           "label": "DNP",
           "name": "${DNP}",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Arrow Part Number",
+          "name": "Arrow Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Arrow Price/Stock",
+          "name": "Arrow Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Availability",
+          "name": "Availability",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Cap Code",
+          "name": "Cap Code",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Check_prices",
+          "name": "Check_prices",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description_1",
+          "name": "Description_1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Dielectric",
+          "name": "Dielectric",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MF",
+          "name": "MF",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MFN",
+          "name": "MFN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser_Part_Number",
+          "name": "Mouser_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser_Price-Stock",
+          "name": "Mouser_Price-Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MP",
+          "name": "MP",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Power",
+          "name": "Power",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Power Rating",
+          "name": "Power Rating",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Price",
+          "name": "Price",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PROD_ID",
+          "name": "PROD_ID",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Purchase-URL",
+          "name": "Purchase-URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Series",
+          "name": "Series",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SnapEDA_Link",
+          "name": "SnapEDA_Link",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SNAPEDA_PACKAGE_ID",
+          "name": "SNAPEDA_PACKAGE_ID",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SNAPEDA_PN",
+          "name": "SNAPEDA_PN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Tolerance",
+          "name": "Tolerance",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Value Code",
+          "name": "Value Code",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Verification",
+          "name": "Verification",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Verification Status",
+          "name": "Verification Status",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Voltage",
+          "name": "Voltage",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Voltage Rating",
+          "name": "Voltage Rating",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": false,
-      "name": "Grouped By Value",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -650,7 +925,7 @@
         "uuid": "20b300f4-611e-48a6-aaa6-9033662ecd14"
       }
     ],
-    "used_designators": "U20-21,U24-28,PSU1,#PWR1-2,#PWR4-6,#PWR8-12,#PWR15-21,#PWR27,#PWR38-39,#PWR79,#PWR85-86,#PWR106-107,#PWR110-116,#PWR118-119,#PWR124,#PWR131-135,#PWR153-159,#PWR161-196,L3-4,C2-3,C20-26,C41,C45-46,C60,C70-79,IC1-3,R3-4,R22,R24,R26-27,R29-30,R32-33,R37-38,R50-55,R64,R67,R69-70,R73-74,R77-99,PS3,D3-13,TP75-76,J12,J14-19,Q3-5,FL2,H9-12",
+    "used_designators": "U20-21,U24-28,PSU1,#PWR1-2,#PWR4-6,#PWR8-12,#PWR15-21,#PWR27,#PWR38-39,#PWR79,#PWR85-86,#PWR106-107,#PWR110-116,#PWR118-119,#PWR124,#PWR130-135,#PWR153-159,#PWR161-196,L3-4,C2-3,C5-10,C15-17,C20-26,C41,C45-46,C60,C69-79,IC1-3,R3-4,R6-8,R12,R22-24,R26-27,R29-30,R32-33,R36-38,R49-55,R64-65,R67,R69-70,R73-74,R77-99,PS3,D3-15,TP23,TP75-77,J12,J14-19,Q1,Q3-5,FL2-3,H9-12,S2",
     "variants": []
   },
   "sheets": [
@@ -673,10 +948,6 @@
     [
       "95b1fae6-cb01-4557-bc96-171c4cc0e579",
       "Power"
-    ],
-    [
-      "75038bbc-2ae2-4de8-bc85-b4ce6542d302",
-      "BMS"
     ],
     [
       "81460721-132a-475a-beee-c985d3ff91ae",

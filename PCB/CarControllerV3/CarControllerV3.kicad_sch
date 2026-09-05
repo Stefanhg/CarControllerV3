@@ -759,7 +759,7 @@
 				)
 			)
 		)
-		(property "Footprint" "holes:3.2mm_plated"
+		(property "Footprint" "footprints:3.2mm_plated"
 			(at 122.936 170.434 0)
 			(hide yes)
 			(show_name no)
@@ -835,7 +835,7 @@
 				)
 			)
 		)
-		(property "Footprint" "holes:3.2mm_plated"
+		(property "Footprint" "footprints:3.2mm_plated"
 			(at 153.924 175.006 0)
 			(hide yes)
 			(show_name no)
@@ -911,7 +911,7 @@
 				)
 			)
 		)
-		(property "Footprint" "holes:3.2mm_plated"
+		(property "Footprint" "footprints:3.2mm_plated"
 			(at 153.924 164.846 0)
 			(hide yes)
 			(show_name no)
@@ -1303,7 +1303,7 @@
 				)
 			)
 		)
-		(property "Footprint" "holes:3.2mm_plated"
+		(property "Footprint" "footprints:3.2mm_plated"
 			(at 138.176 170.434 0)
 			(hide yes)
 			(show_name no)
@@ -1379,7 +1379,7 @@
 				)
 			)
 		)
-		(property "Footprint" "holes:3.2mm_plated"
+		(property "Footprint" "footprints:3.2mm_plated"
 			(at 122.936 180.594 0)
 			(hide yes)
 			(show_name no)
@@ -1455,7 +1455,7 @@
 				)
 			)
 		)
-		(property "Footprint" "holes:3.2mm_plated"
+		(property "Footprint" "footprints:3.2mm_plated"
 			(at 122.936 151.384 0)
 			(hide yes)
 			(show_name no)
@@ -1610,7 +1610,7 @@
 				)
 			)
 		)
-		(property "Footprint" "holes:3.2mm_plated"
+		(property "Footprint" "footprints:3.2mm_plated"
 			(at 138.176 180.594 0)
 			(hide yes)
 			(show_name no)
@@ -1686,7 +1686,7 @@
 				)
 			)
 		)
-		(property "Footprint" "holes:3.2mm_plated"
+		(property "Footprint" "footprints:3.2mm_plated"
 			(at 153.416 151.384 0)
 			(hide yes)
 			(show_name no)
@@ -1944,52 +1944,6 @@
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14"
 					(page "9")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 165.1 62.23)
-		(size 21.59 15.24)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "75038bbc-2ae2-4de8-bc85-b4ce6542d302")
-		(property "Sheetname" "BMS"
-			(at 165.1 61.5184 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "bms.kicad_sch"
-			(at 165.1 78.0546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "CarControllerV3"
-				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14"
-					(page "6")
 				)
 			)
 		)
