@@ -1,0 +1,3 @@
+https://github.com/syssi/esphome-jk-bms
+
+Borrow code, expand for this project

@@ -1480,7 +1480,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:CAPC1608X90"
+			(property "Footprint" "footprints:"
 				(at 0 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1633,7 +1633,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:CAPC1608X90"
+			(property "Footprint" "footprints:"
 				(at 0 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2127,7 +2127,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+			(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2315,7 +2315,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+			(property "Footprint" "footprints:"
 				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2500,7 +2500,7 @@
 					)
 				)
 			)
-			(property "Footprint" "STM32C092RCT6:LQFP64_STM"
+			(property "Footprint" "footprints:LQFP64_STM-L"
 				(at 4.572 40.894 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2567,10 +2567,10 @@
 					)
 				)
 			)
-			(symbol "STM32C092RCT6_0_1"
+			(symbol "STM32C092RCT6_1_1"
 				(rectangle
-					(start -17.78 22.86)
-					(end 16.51 -25.4)
+					(start -15.24 21.59)
+					(end 13.97 -22.86)
 					(stroke
 						(width 0)
 						(type default)
@@ -2579,10 +2579,8 @@
 						(type none)
 					)
 				)
-			)
-			(symbol "STM32C092RCT6_1_1"
 				(pin bidirectional line
-					(at -16.51 17.78 0)
+					(at -20.32 17.78 0)
 					(length 5.08)
 					(name "PA0"
 						(effects
@@ -2600,7 +2598,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 15.24 0)
+					(at -20.32 15.24 0)
 					(length 5.08)
 					(name "PA1"
 						(effects
@@ -2618,7 +2616,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 12.7 0)
+					(at -20.32 12.7 0)
 					(length 5.08)
 					(name "PA2"
 						(effects
@@ -2636,7 +2634,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 10.16 0)
+					(at -20.32 10.16 0)
 					(length 5.08)
 					(name "PA3"
 						(effects
@@ -2654,7 +2652,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 7.62 0)
+					(at -20.32 7.62 0)
 					(length 5.08)
 					(name "PA4"
 						(effects
@@ -2672,7 +2670,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 5.08 0)
+					(at -20.32 5.08 0)
 					(length 5.08)
 					(name "PA5"
 						(effects
@@ -2690,7 +2688,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 2.54 0)
+					(at -20.32 2.54 0)
 					(length 5.08)
 					(name "PA6"
 						(effects
@@ -2708,7 +2706,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 0 0)
+					(at -20.32 0 0)
 					(length 5.08)
 					(name "PA7"
 						(effects
@@ -2726,7 +2724,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 17.78 180)
+					(at 19.05 17.78 180)
 					(length 5.08)
 					(name "PB0"
 						(effects
@@ -2744,7 +2742,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 15.24 180)
+					(at 19.05 15.24 180)
 					(length 5.08)
 					(name "PB1"
 						(effects
@@ -2762,7 +2760,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 12.7 180)
+					(at 19.05 12.7 180)
 					(length 5.08)
 					(name "PB2"
 						(effects
@@ -2780,7 +2778,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -7.62 180)
+					(at 19.05 -7.62 180)
 					(length 5.08)
 					(name "PB10"
 						(effects
@@ -2798,7 +2796,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -10.16 180)
+					(at 19.05 -10.16 180)
 					(length 5.08)
 					(name "PB11"
 						(effects
@@ -2816,7 +2814,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -12.7 180)
+					(at 19.05 -12.7 180)
 					(length 5.08)
 					(name "PB12"
 						(effects
@@ -2834,7 +2832,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -15.24 180)
+					(at 19.05 -15.24 180)
 					(length 5.08)
 					(name "PB13"
 						(effects
@@ -2852,7 +2850,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -17.78 180)
+					(at 19.05 -17.78 180)
 					(length 5.08)
 					(name "PB14"
 						(effects
@@ -2870,7 +2868,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -20.32 180)
+					(at 19.05 -20.32 180)
 					(length 5.08)
 					(name "PB15"
 						(effects
@@ -2888,7 +2886,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 -2.54 0)
+					(at -20.32 -2.54 0)
 					(length 5.08)
 					(name "PA8"
 						(effects
@@ -2906,7 +2904,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 -5.08 0)
+					(at -20.32 -5.08 0)
 					(length 5.08)
 					(name "PA9"
 						(effects
@@ -2924,7 +2922,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 -7.62 0)
+					(at -20.32 -7.62 0)
 					(length 5.08)
 					(name "PA10"
 						(effects
@@ -2942,7 +2940,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 -10.16 0)
+					(at -20.32 -10.16 0)
 					(length 5.08)
 					(name "PA11[PA9]"
 						(effects
@@ -2960,7 +2958,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 -12.7 0)
+					(at -20.32 -12.7 0)
 					(length 5.08)
 					(name "PA12[PA10]"
 						(effects
@@ -2978,9 +2976,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 -15.24 0)
+					(at -20.32 -15.24 0)
 					(length 5.08)
-					(name "PA13"
+					(name "PA13/SWDIO"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2996,9 +2994,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 -17.78 0)
+					(at -20.32 -17.78 0)
 					(length 5.08)
-					(name "PA14-BOOT0"
+					(name "PA14/BOOT0/SWCLK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3014,7 +3012,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -16.51 -20.32 0)
+					(at -20.32 -20.32 0)
 					(length 5.08)
 					(name "PA15"
 						(effects
@@ -3032,7 +3030,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 10.16 180)
+					(at 19.05 10.16 180)
 					(length 5.08)
 					(name "PB3"
 						(effects
@@ -3050,7 +3048,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 7.62 180)
+					(at 19.05 7.62 180)
 					(length 5.08)
 					(name "PB4"
 						(effects
@@ -3068,7 +3066,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 5.08 180)
+					(at 19.05 5.08 180)
 					(length 5.08)
 					(name "PB5"
 						(effects
@@ -3086,7 +3084,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 2.54 180)
+					(at 19.05 2.54 180)
 					(length 5.08)
 					(name "PB6"
 						(effects
@@ -3104,7 +3102,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 0 180)
+					(at 19.05 0 180)
 					(length 5.08)
 					(name "PB7"
 						(effects
@@ -3122,7 +3120,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -2.54 180)
+					(at 19.05 -2.54 180)
 					(length 5.08)
 					(name "PB8"
 						(effects
@@ -3140,7 +3138,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -5.08 180)
+					(at 19.05 -5.08 180)
 					(length 5.08)
 					(name "PB9"
 						(effects
@@ -3159,685 +3157,9 @@
 				)
 			)
 			(symbol "STM32C092RCT6_2_1"
-				(pin bidirectional line
-					(at -22.86 -7.62 0)
-					(length 5.08)
-					(name "PC11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 -10.16 0)
-					(length 5.08)
-					(name "PC12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 -12.7 0)
-					(length 5.08)
-					(name "PC13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 -15.24 0)
-					(length 5.08)
-					(name "PC14-OSCX_IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 -17.78 0)
-					(length 5.08)
-					(name "PC15-OSCX_OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 21.59 -12.7 180)
-					(length 5.08)
-					(name "PF3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 21.59 -22.86 180)
-					(length 5.08)
-					(name "VREF+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 21.59 -17.78 180)
-					(length 5.08)
-					(name "VDD/VDDA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -22.86 -22.86 0)
-					(length 5.08)
-					(name "VSS/VSSA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 21.59 -5.08 180)
-					(length 5.08)
-					(name "PF0-OSC_IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 21.59 -7.62 180)
-					(length 5.08)
-					(name "PF1-OSC_OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 21.59 -10.16 180)
-					(length 5.08)
-					(name "PF2-NRST"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 20.32 0)
-					(length 5.08)
-					(name "PC0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 17.78 0)
-					(length 5.08)
-					(name "PC1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 15.24 0)
-					(length 5.08)
-					(name "PC2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 12.7 0)
-					(length 5.08)
-					(name "PC3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 10.16 0)
-					(length 5.08)
-					(name "PC4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "25"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 7.62 0)
-					(length 5.08)
-					(name "PC5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "26"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 5.08 0)
-					(length 5.08)
-					(name "PC6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "38"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 2.54 0)
-					(length 5.08)
-					(name "PC7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "39"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 21.59 2.54 180)
-					(length 5.08)
-					(name "PD8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "40"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 21.59 0 180)
-					(length 5.08)
-					(name "PD9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "41"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 0 0)
-					(length 5.08)
-					(name "PC8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "48"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 -2.54 0)
-					(length 5.08)
-					(name "PC9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "49"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 21.59 20.32 180)
-					(length 5.08)
-					(name "PD0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "50"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 21.59 17.78 180)
-					(length 5.08)
-					(name "PD1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "51"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 21.59 15.24 180)
-					(length 5.08)
-					(name "PD2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "52"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 21.59 12.7 180)
-					(length 5.08)
-					(name "PD3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "53"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 21.59 10.16 180)
-					(length 5.08)
-					(name "PD4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "54"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 21.59 7.62 180)
-					(length 5.08)
-					(name "PD5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "55"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 21.59 5.08 180)
-					(length 5.08)
-					(name "PD6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "56"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 -5.08 0)
-					(length 5.08)
-					(name "PC10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "64"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "STM32C092RCT6_1"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0.254 28.702 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "STM32C092RCT6"
-				(at 0.254 26.162 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "STM32C092RCT6:LQFP64_STM"
-				(at 4.572 40.894 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32c091cb.pdf"
-				(at -0.508 42.418 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" ""
-				(at -11.43 21.59 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "STM32C092RCT6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "LQFP64_STM LQFP64_STM-M LQFP64_STM-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "STM32C092RCT6_1_0_1"
 				(rectangle
-					(start -11.43 22.86)
-					(end 10.16 -25.4)
+					(start -17.78 24.13)
+					(end 16.51 -26.67)
 					(stroke
 						(width 0)
 						(type default)
@@ -3846,586 +3168,6 @@
 						(type none)
 					)
 				)
-			)
-			(symbol "STM32C092RCT6_1_1_1"
-				(pin bidirectional line
-					(at -16.51 17.78 0)
-					(length 5.08)
-					(name "PA0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 15.24 0)
-					(length 5.08)
-					(name "PA1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 12.7 0)
-					(length 5.08)
-					(name "PA2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 10.16 0)
-					(length 5.08)
-					(name "PA3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 7.62 0)
-					(length 5.08)
-					(name "PA4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 5.08 0)
-					(length 5.08)
-					(name "PA5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "22"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 2.54 0)
-					(length 5.08)
-					(name "PA6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "23"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 0 0)
-					(length 5.08)
-					(name "PA7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "24"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 17.78 180)
-					(length 5.08)
-					(name "PB0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "27"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 15.24 180)
-					(length 5.08)
-					(name "PB1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "28"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 12.7 180)
-					(length 5.08)
-					(name "PB2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "29"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -7.62 180)
-					(length 5.08)
-					(name "PB10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "30"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -10.16 180)
-					(length 5.08)
-					(name "PB11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "31"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -12.7 180)
-					(length 5.08)
-					(name "PB12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "32"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -15.24 180)
-					(length 5.08)
-					(name "PB13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "33"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -17.78 180)
-					(length 5.08)
-					(name "PB14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "34"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -20.32 180)
-					(length 5.08)
-					(name "PB15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "35"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 -2.54 0)
-					(length 5.08)
-					(name "PA8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "36"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 -5.08 0)
-					(length 5.08)
-					(name "PA9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "37"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 -7.62 0)
-					(length 5.08)
-					(name "PA10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "42"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 -10.16 0)
-					(length 5.08)
-					(name "PA11[PA9]"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "43"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 -12.7 0)
-					(length 5.08)
-					(name "PA12[PA10]"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "44"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 -15.24 0)
-					(length 5.08)
-					(name "PA13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "45"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 -17.78 0)
-					(length 5.08)
-					(name "PA14-BOOT0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "46"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -16.51 -20.32 0)
-					(length 5.08)
-					(name "PA15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "47"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 10.16 180)
-					(length 5.08)
-					(name "PB3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "57"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 7.62 180)
-					(length 5.08)
-					(name "PB4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "58"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 5.08 180)
-					(length 5.08)
-					(name "PB5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "59"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 2.54 180)
-					(length 5.08)
-					(name "PB6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "60"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 0 180)
-					(length 5.08)
-					(name "PB7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "61"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -2.54 180)
-					(length 5.08)
-					(name "PB8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "62"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -5.08 180)
-					(length 5.08)
-					(name "PB9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "63"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "STM32C092RCT6_1_2_1"
 				(pin bidirectional line
 					(at -22.86 -7.62 0)
 					(length 5.08)
@@ -5035,7 +3777,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SparkFun-Connector:1x02"
+			(property "Footprint" "footprints:1x02"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8732,6 +7474,30 @@
 			)
 		)
 	)
+	(global_label "IOPIN4"
+		(shape output)
+		(at 250.19 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2b1886e9-8353-4da8-899a-942e4fd250ad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 259.5253 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "BMS_RX"
 		(shape output)
 		(at 115.57 85.09 180)
@@ -8900,6 +7666,30 @@
 			)
 		)
 	)
+	(global_label "IOPIN1"
+		(shape output)
+		(at 250.19 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "44a15aea-0ee3-4a2c-8d33-152f02bc4256")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 259.5253 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "CAN_RX"
 		(shape output)
 		(at 165.1 85.09 0)
@@ -8961,6 +7751,30 @@
 		(uuid "4fd3aed2-1b03-48bf-92ba-4d25c05daaeb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 173.1047 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IOPIN5"
+		(shape output)
+		(at 250.19 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "54f85147-cb5c-41e2-a2e4-01650fb0ee71")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 259.5253 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9089,6 +7903,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO2_ANA_MOD"
+		(shape bidirectional)
+		(at 250.19 101.6 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6f391a4b-d9ef-4385-b0b2-9a05ae228f43")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 269.4661 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -9236,6 +8074,30 @@
 			)
 		)
 	)
+	(global_label "I2C_SCL_2"
+		(shape bidirectional)
+		(at 250.19 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8f173e6f-26bc-4465-b087-dc1b415a018d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.0231 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "LDR_Senser_ADC"
 		(shape input)
 		(at 121.92 29.21 180)
@@ -9273,6 +8135,30 @@
 		(uuid "94eb7a12-6ce9-4e28-94fd-56348d741aca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 74.8914 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO5_ANA_MOD"
+		(shape bidirectional)
+		(at 250.19 109.22 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "96e1b119-aa15-4b9f-b650-9373f8b5cf3d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 269.4661 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9332,6 +8218,54 @@
 			)
 		)
 	)
+	(global_label "IOPIN2"
+		(shape output)
+		(at 250.19 78.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9d38fe3d-1bc9-4e12-8248-946b0a330364")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 259.5253 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_SDA_2"
+		(shape bidirectional)
+		(at 250.19 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a1d83508-81bb-44c9-94cd-abd98cd09962")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.0836 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "MCU_PWM_CHG_PMP"
 		(shape output)
 		(at 115.57 118.11 180)
@@ -9353,6 +8287,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "IOPIN3"
+		(shape output)
+		(at 250.19 81.28 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aa5e0390-78dd-4666-84b6-2822ba5b1c21")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 259.5253 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -9548,6 +8506,30 @@
 			)
 		)
 	)
+	(global_label "GPIO4_ANA_MOD"
+		(shape bidirectional)
+		(at 250.19 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e17b0612-f975-4fa9-b744-5036dacf72a7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 269.4661 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "MCU_RST"
 		(shape output)
 		(at 62.23 101.6 0)
@@ -9561,6 +8543,30 @@
 		(uuid "e1ec1167-aa8f-4aa9-9e5a-6d3ab5cdc7aa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 73.6818 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO3_ANA_MOD"
+		(shape bidirectional)
+		(at 250.19 104.14 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e59ed82c-7c07-4e40-8118-170b5ad4cbac")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 269.4661 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9593,6 +8599,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "GPIO1_ANA_MOD"
+		(shape bidirectional)
+		(at 250.19 99.06 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ed90c0cd-a30c-4f0e-a7f6-c25b1fc86949")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 269.4661 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -9645,7 +8675,6 @@
 		)
 	)
 	(symbol
-		(lib_name "STM32C092RCT6_1")
 		(lib_id "STM32C092RCT6:STM32C092RCT6")
 		(at 142.24 44.45 0)
 		(unit 1)
@@ -9667,7 +8696,7 @@
 			)
 		)
 		(property "Value" "STM32C092RCT6"
-			(at 142.24 20.574 0)
+			(at 142.494 18.288 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9701,7 +8730,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 123.19 21.59 0)
+			(at 130.81 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10046,7 +9075,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 191.516 139.446 90)
+			(at 191.135 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10204,7 +9233,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 73.914 176.276 0)
+			(at 69.85 177.165 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10628,7 +9657,7 @@
 			)
 		)
 		(property "Value" "TS13-1212-73-BK-260-D"
-			(at 38.354 105.664 0)
+			(at 49.53 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10872,7 +9901,7 @@
 			)
 		)
 		(property "Value" "TCAN3404DRBRQ1"
-			(at 237.236 51.562 0)
+			(at 237.744 51.816 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10883,7 +9912,7 @@
 			)
 		)
 		(property "Footprint" "footprints:SON65P300X300X100-9N-D"
-			(at 276.86 138.1 0)
+			(at 264.16 133.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10895,7 +9924,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/product/TCAN3404-Q1"
-			(at 276.86 238.1 0)
+			(at 264.16 233.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10907,7 +9936,7 @@
 			)
 		)
 		(property "Description" "CAN Interface IC Automotive 3.3V CAN flexible-data-rate ("
-			(at 245.11 43.18 0)
+			(at 248.92 27.178 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10918,7 +9947,7 @@
 			)
 		)
 		(property "Height" "1"
-			(at 276.86 438.1 0)
+			(at 264.16 433.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10930,7 +9959,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 276.86 538.1 0)
+			(at 264.16 533.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10942,7 +9971,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TCAN3404DRBRQ1"
-			(at 276.86 638.1 0)
+			(at 264.16 633.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10954,7 +9983,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-TCAN3404DRBRQ1"
-			(at 276.86 738.1 0)
+			(at 264.16 733.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10966,7 +9995,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TCAN3404DRBRQ1?qs=VVKQmw408U9wZh0IDi4s%252BA%3D%3D"
-			(at 276.86 838.1 0)
+			(at 264.16 833.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10978,7 +10007,7 @@
 			)
 		)
 		(property "Arrow Part Number" "TCAN3404DRBRQ1"
-			(at 276.86 938.1 0)
+			(at 264.16 933.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10990,7 +10019,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/tcan3404drbrq1/texas-instruments?region=nac"
-			(at 276.86 1038.1 0)
+			(at 264.16 1033.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11059,7 +10088,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 73.914 171.196 0)
+			(at 69.85 172.085 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11172,7 +10201,8 @@
 			)
 		)
 		(property "Value" "16MHz"
-			(at 190.246 111.252 90)
+			(at 186.69 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11320,7 +10350,7 @@
 			)
 		)
 		(property "Value" "RT424005"
-			(at 130.81 164.846 0)
+			(at 134.62 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11936,7 +10966,7 @@
 			)
 		)
 		(property "Value" "RT424005"
-			(at 153.162 164.592 0)
+			(at 157.48 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12111,7 +11141,7 @@
 			)
 		)
 		(property "Value" "2x5"
-			(at 51.308 136.652 90)
+			(at 47.66 118.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12455,7 +11485,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 45.974 79.248 90)
+			(at 45.085 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12567,7 +11597,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 65.024 178.816 0)
+			(at 60.96 179.705 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12679,7 +11709,7 @@
 			)
 		)
 		(property "Value" "RT424005"
-			(at 118.872 164.592 0)
+			(at 123.19 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13086,7 +12116,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 73.914 181.356 0)
+			(at 69.85 182.245 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13429,7 +12459,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 99.06 162.052 0)
+			(at 99.06 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13509,7 +12539,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 160.528 133.096 90)
+			(at 167.64 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13819,7 +12849,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 65.024 183.896 0)
+			(at 60.96 184.785 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13931,7 +12961,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 65.024 173.736 0)
+			(at 60.96 174.625 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14043,7 +13073,7 @@
 			)
 		)
 		(property "Value" "RT424005"
-			(at 141.986 164.592 0)
+			(at 146.05 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14174,7 +13204,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 121.92 80.01 0)
+			(at 129.54 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14484,7 +13514,7 @@
 			)
 		)
 		(property "Value" "RT424005"
-			(at 165.1 164.846 0)
+			(at 168.91 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14771,7 +13801,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 182.372 139.446 90)
+			(at 175.26 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14850,7 +13880,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 223.774 37.338 0)
+			(at 223.52 31.115 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14871,7 +13901,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
-			(at 223.52 34.29 0)
+			(at 223.774 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15007,7 +14037,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 42.926 66.04 0)
+			(at 43.18 66.294 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -718,7 +718,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "footprints:BC847BHZGT116_SOT23"
+			(property "Footprint" "footprints:BC847BHZGT116-SOT23"
 				(at 0.762 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -928,7 +928,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "footprints:BC847BHZGT116_SOT23"
+			(property "Footprint" "footprints:BC847BHZGT116-SOT23"
 				(at 0.762 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -955,16 +955,6 @@
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1145,7 +1135,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:CAPC1608X90"
+			(property "Footprint" "footprints:"
 				(at 0 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1298,7 +1288,7 @@
 					)
 				)
 			)
-			(property "Footprint" "CC0805KKX5R8BB106:CC0805KKX5R8BB106-CAPC2013X145N"
+			(property "Footprint" "footprints:CC0805KKX5R8BB106-CAPC2013X145N"
 				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1980,7 +1970,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+			(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2168,7 +2158,7 @@
 					)
 				)
 			)
-			(property "Footprint" "RC0603FR:RC0603FR-RESC1608X60N"
+			(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2356,7 +2346,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+			(property "Footprint" "footprints:"
 				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2544,7 +2534,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+			(property "Footprint" "footprints:"
 				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2732,7 +2722,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+			(property "Footprint" "footprints:"
 				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4722,7 +4712,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 98.806 173.736 90)
+			(at 92.71 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4802,7 +4792,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 112.268 175.006 90)
+			(at 112.268 172.72 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -4881,7 +4871,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 95.758 128.016 90)
+			(at 95.758 125.73 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -4962,7 +4952,7 @@
 			)
 		)
 		(property "Value" "BC857B"
-			(at 79.502 169.926 0)
+			(at 80.01 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5123,7 +5113,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 90.17 168.656 0)
+			(at 90.17 162.052 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -5192,7 +5182,7 @@
 		(dnp no)
 		(uuid "245684cc-2ea3-4054-a637-9df093923794")
 		(property "Reference" "Q5"
-			(at 62.23 176.276 0)
+			(at 62.23 174.498 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5203,7 +5193,7 @@
 			)
 		)
 		(property "Value" "BC847B"
-			(at 62.23 178.816 0)
+			(at 62.23 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5364,7 +5354,7 @@
 			)
 		)
 		(property "Value" "7.5K"
-			(at 57.912 55.372 90)
+			(at 56.515 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5476,7 +5466,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 128.778 37.846 90)
+			(at 128.778 35.56 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -5710,7 +5700,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 63.246 158.496 90)
+			(at 63.5 158.242 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5822,7 +5812,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 47.498 45.466 90)
+			(at 47.498 43.18 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -6522,7 +6512,7 @@
 			)
 		)
 		(property "Value" "AMS1117-3.3"
-			(at 153.67 27.178 0)
+			(at 149.86 41.148 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6774,7 +6764,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 46.228 125.476 90)
+			(at 46.99 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7121,7 +7111,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 144.018 37.592 90)
+			(at 137.16 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7293,7 +7283,7 @@
 			)
 		)
 		(property "Value" "7.5K"
-			(at 109.982 52.832 90)
+			(at 108.585 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7405,7 +7395,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 113.538 125.476 90)
+			(at 114.3 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7640,7 +7630,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 104.648 125.476 90)
+			(at 104.648 123.19 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -8108,7 +8098,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 119.888 37.846 90)
+			(at 119.888 35.56 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -8420,7 +8410,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 86.868 37.592 90)
+			(at 80.01 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8500,7 +8490,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 49.53 176.022 0)
+			(at 49.53 175.895 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -8612,7 +8602,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 185.928 36.576 90)
+			(at 185.928 34.29 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -8691,7 +8681,7 @@
 			)
 		)
 		(property "Value" "39K"
-			(at 109.982 39.116 90)
+			(at 108.585 38.1 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -8882,7 +8872,7 @@
 			)
 		)
 		(property "Value" "BC847B"
-			(at 79.756 160.274 0)
+			(at 80.01 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8966,7 +8956,7 @@
 			)
 		)
 		(property "Value" "ICL7660AIBAZA"
-			(at 61.468 131.826 0)
+			(at 61.976 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8977,7 +8967,7 @@
 			)
 		)
 		(property "Footprint" "footprints:SOIC127P600X175-8N"
-			(at 68.58 128.27 0)
+			(at 68.326 160.274 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8989,7 +8979,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 128.27 0)
+			(at 68.58 162.814 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9000,7 +8990,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 68.58 128.27 0)
+			(at 68.58 162.814 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9011,7 +9001,7 @@
 			)
 		)
 		(property "MF" "Renesas Electronics America Inc"
-			(at 68.58 128.27 0)
+			(at 68.326 160.274 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9023,7 +9013,7 @@
 			)
 		)
 		(property "Description_1" "\n                        \n                            Charge Pump Switching Regulator IC Positive or Negative Fixed -Vin, 2Vin 1 Output 45mA 8-SOIC (0.154, 3.90mm Width)\n                        \n"
-			(at 68.58 128.27 0)
+			(at 68.326 160.274 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9035,7 +9025,7 @@
 			)
 		)
 		(property "PACKAGE" "8-SOIC"
-			(at 68.58 128.27 0)
+			(at 68.58 162.814 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9047,7 +9037,7 @@
 			)
 		)
 		(property "MPN" "ICL7660AIBAZA"
-			(at 68.58 128.27 0)
+			(at 68.58 162.814 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9059,7 +9049,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 68.58 128.27 0)
+			(at 68.58 162.814 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9071,7 +9061,7 @@
 			)
 		)
 		(property "Package" "SOIC-8 Renesas Electronics America Inc"
-			(at 68.58 128.27 0)
+			(at 68.326 160.274 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9083,7 +9073,7 @@
 			)
 		)
 		(property "OC_FARNELL" "1562068"
-			(at 68.58 128.27 0)
+			(at 68.58 162.814 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9095,7 +9085,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/ICL7660AIBAZA/Renesas/view-part/?ref=snap"
-			(at 68.58 128.27 0)
+			(at 68.326 160.274 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9107,7 +9097,7 @@
 			)
 		)
 		(property "MP" "ICL7660AIBAZA"
-			(at 68.58 128.27 0)
+			(at 68.58 162.814 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9119,7 +9109,7 @@
 			)
 		)
 		(property "SUPPLIER" "Intersil"
-			(at 68.58 128.27 0)
+			(at 68.58 162.814 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9131,7 +9121,7 @@
 			)
 		)
 		(property "OC_NEWARK" "61J6199"
-			(at 68.58 128.27 0)
+			(at 68.58 162.814 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9143,7 +9133,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 68.58 128.27 0)
+			(at 68.58 162.814 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9155,7 +9145,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/ICL7660AIBAZA/Renesas/view-part/?ref=eda"
-			(at 68.58 128.27 0)
+			(at 68.326 160.274 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9300,7 +9290,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 106.426 167.386 0)
+			(at 102.87 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9380,7 +9370,7 @@
 			)
 		)
 		(property "Value" "39K"
-			(at 57.912 42.926 90)
+			(at 56.515 41.91 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects

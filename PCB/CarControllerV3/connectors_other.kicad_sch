@@ -40,7 +40,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "BLM18BA220SN1D:BLM18BA220SN1D-BEADC1608X95N"
+			(property "Footprint" "footprints:BLM18BA220SN1D-BEADC1608X95N"
 				(at 0.762 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -207,7 +207,7 @@
 					)
 				)
 			)
-			(property "Footprint" "C1206X222KGRACTU:C1206X222KGRACTU-CAP3216X125N"
+			(property "Footprint" "footprints:C1206X222KGRACTU-CAP3216X125N"
 				(at 0.762 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -371,7 +371,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:CAPC1608X90"
+			(property "Footprint" "footprints:"
 				(at 0 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -524,7 +524,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:CAPC1608X90"
+			(property "Footprint" "footprints:"
 				(at 0 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1244,7 +1244,7 @@
 					)
 				)
 			)
-			(property "Footprint" "FEMTOSMDC010F-2:FEMTOSMDC010F-2-RESC1608X60N"
+			(property "Footprint" "footprints:FEMTOSMDC010F-2-RESC1608X60N"
 				(at 0.762 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1445,7 +1445,7 @@
 					)
 				)
 			)
-			(property "Footprint" "RC0603FR:RC0603FR-RESC1608X60N"
+			(property "Footprint" "footprints:RC0603FR-RESC1608X60N"
 				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1633,7 +1633,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+			(property "Footprint" "footprints:"
 				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1821,7 +1821,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+			(property "Footprint" "footprints:"
 				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2009,7 +2009,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+			(property "Footprint" "footprints:"
 				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2197,7 +2197,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:RC0603FR-RESC1608X60N.pretty"
+			(property "Footprint" "footprints:"
 				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2384,7 +2384,7 @@
 					(justify right)
 				)
 			)
-			(property "Footprint" "SparkFun-Connector:USB-C_16"
+			(property "Footprint" "footprints:USB-C_16"
 				(at 0 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3014,7 +3014,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "USBLC6-2P6:USBLC6-2P6-SOT50P160X60-6N"
+			(property "Footprint" "footprints:USBLC6-2P6-SOT50P160X60-6N"
 				(at 0.762 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4167,7 +4167,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "testpoints:testpoints-B1_6"
+			(property "Footprint" "footprints:testpoints-B1_6"
 				(at 0.762 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6143,7 +6143,7 @@
 			)
 		)
 		(property "Value" "USB_C_Receptacle"
-			(at 35.052 107.95 0)
+			(at 45.72 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6270,7 +6270,7 @@
 			)
 		)
 		(property "Value" "5.1K"
-			(at 55.372 70.866 90)
+			(at 53.975 69.85 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -6415,7 +6415,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 53.34 20.32 0)
+			(at 53.34 13.716 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6459,7 +6459,7 @@
 			)
 		)
 		(property "Value" "2.2n 2kV"
-			(at 32.258 73.152 90)
+			(at 31.75 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6539,7 +6539,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 72.136 119.38 0)
+			(at 72.39 119.634 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6616,7 +6616,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 72.136 39.37 0)
+			(at 72.39 39.624 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6692,7 +6692,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 212.598 46.228 90)
+			(at 207.645 44.45 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -6883,7 +6883,7 @@
 			)
 		)
 		(property "Value" "USB_C_Receptacle"
-			(at 34.29 27.94 0)
+			(at 45.72 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7010,7 +7010,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 155.702 39.116 90)
+			(at 156.21 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7243,7 +7243,7 @@
 			)
 		)
 		(property "Value" "5.1K"
-			(at 47.752 147.32 90)
+			(at 46.355 146.05 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -7432,7 +7432,7 @@
 			)
 		)
 		(property "Value" "2.2n 2kV"
-			(at 32.258 149.352 90)
+			(at 31.75 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7623,7 +7623,7 @@
 			)
 		)
 		(property "Value" "2.2n 2kV"
-			(at 23.368 73.152 90)
+			(at 22.86 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7859,7 +7859,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 254 50.292 0)
+			(at 254 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8436,7 +8436,7 @@
 			)
 		)
 		(property "Value" "5.1K"
-			(at 47.752 71.12 90)
+			(at 46.355 69.85 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -9162,7 +9162,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 172.212 38.862 90)
+			(at 172.72 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9241,7 +9241,7 @@
 			)
 		)
 		(property "Value" "5.1K"
-			(at 55.372 147.066 90)
+			(at 53.975 146.05 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -9541,7 +9541,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 135.89 29.21 0)
+			(at 135.89 22.606 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9711,7 +9711,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 54.61 102.87 0)
+			(at 54.61 96.266 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10067,7 +10067,7 @@
 			)
 		)
 		(property "Value" "47K"
-			(at 194.818 53.594 90)
+			(at 193.675 52.07 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -10256,7 +10256,7 @@
 			)
 		)
 		(property "Value" "2.2n 2kV"
-			(at 23.368 149.352 90)
+			(at 22.86 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10568,7 +10568,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 186.436 41.656 90)
+			(at 187.96 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11141,7 +11141,7 @@
 			)
 		)
 		(property "Value" "33K"
-			(at 194.818 40.894 90)
+			(at 193.675 39.37 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
