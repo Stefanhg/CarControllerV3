@@ -6403,7 +6403,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 144.78) (xy 144.78 144.78)
+			(xy 153.67 144.78) (xy 144.78 144.78)
 		)
 		(stroke
 			(width 0)
@@ -6493,7 +6493,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 151.13) (xy 152.4 144.78)
+			(xy 153.67 148.59) (xy 153.67 144.78)
 		)
 		(stroke
 			(width 0)
@@ -9212,7 +9212,7 @@
 		(dnp no)
 		(uuid "570cfb90-b7e3-4ac9-bdb2-0173d19e5d1e")
 		(property "Reference" "R33"
-			(at 44.45 63.754 90)
+			(at 44.958 64.008 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9222,7 +9222,7 @@
 			)
 		)
 		(property "Value" "100R"
-			(at 44.196 65.532 90)
+			(at 45.72 65.786 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10571,7 +10571,7 @@
 			)
 		)
 		(property "Value" "2.2n 2kV"
-			(at 170.688 71.12 90)
+			(at 171.958 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10862,7 +10862,7 @@
 	)
 	(symbol
 		(lib_id "power:-12V")
-		(at 152.4 151.13 180)
+		(at 153.67 148.59 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10872,7 +10872,7 @@
 		(dnp no)
 		(uuid "92ad4cde-eeef-4710-8912-b5c60b0ea846")
 		(property "Reference" "#PWR63"
-			(at 152.4 153.67 0)
+			(at 153.67 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10883,7 +10883,7 @@
 			)
 		)
 		(property "Value" "-12V"
-			(at 152.4 154.94 0)
+			(at 153.67 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10893,7 +10893,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 151.13 0)
+			(at 153.67 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10904,7 +10904,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 151.13 0)
+			(at 153.67 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10915,7 +10915,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-12V\""
-			(at 152.4 151.13 0)
+			(at 153.67 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11449,7 +11449,7 @@
 		(dnp no)
 		(uuid "a655a126-dfd3-4a97-bed5-ccbcaf6d107b")
 		(property "Reference" "J6"
-			(at 75.946 130.302 90)
+			(at 74.93 131.826 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11459,8 +11459,8 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "6120XX21621_61201621621"
-			(at 73.06 133.58 0)
+		(property "Value" "2x16"
+			(at 77.724 133.858 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
