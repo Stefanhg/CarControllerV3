@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "CarControllerV3.kicad_pro",
+  "current": "2026-09-11_1906",
+  "runs": {
+    "2026-09-11_1906": {
+      "source_hashes": {
+        "CarControllerV3.kicad_sch": "sha256:092aefba0e48306eaa1a604f04eb93ab1e851b822185408b3129213993065c49",
+        "schematic.json": "sha256:73098a2ec3c00ef52fd059d81ac214d17306db23f85331ada9d205028b9c0755"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "spice": "spice.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py CarControllerV3.kicad_sch"
+      },
+      "generated": "2026-09-11T19:09:40+02:00",
+      "pinned": false
+    }
+  }
+}
