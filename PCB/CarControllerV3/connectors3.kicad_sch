@@ -552,7 +552,7 @@
 					(justify right bottom)
 				)
 			)
-			(property "Value" "6120XX21621_61201621621"
+			(property "Value" "2x16"
 				(at -11.2 -1.87 0)
 				(show_name no)
 				(do_not_autoplace no)
