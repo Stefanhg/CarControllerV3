@@ -10266,7 +10266,7 @@
 			)
 		)
 		(property "Value" "5.1K"
-			(at 46.355 146.05 0)
+			(at 48.006 147.574 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -10532,7 +10532,7 @@
 			)
 		)
 		(property "Value" "2.2n 2kV"
-			(at 31.75 147.32 0)
+			(at 32.766 149.606 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12990,7 +12990,7 @@
 			)
 		)
 		(property "Value" "5.1K"
-			(at 53.975 146.05 0)
+			(at 55.626 147.066 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -14051,7 +14051,7 @@
 			)
 		)
 		(property "Value" "2.2n 2kV"
-			(at 22.86 147.32 0)
+			(at 23.622 149.606 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

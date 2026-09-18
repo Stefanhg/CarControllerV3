@@ -5,3 +5,5 @@ kicad-happy-main/
 /Modules/BMS_CAN_MOD/V1RA/BMS_CAN_MOD_V1RA/BMS_CAN_MOD_V1RA-backups
 /Modules/BMS_EXTERNAL/V1RA/BMS_EXTERNAL_V1RA/BMS_EXTERNAL_V1RA-backups
 *.FCBak
+*.lck
+*.bak
