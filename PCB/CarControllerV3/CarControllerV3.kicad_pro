@@ -60,16 +60,22 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.2,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_thickness": 0.2,
           "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_gap": 0.2,
+          "thermal_relief_spoke_width": 0.25
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -143,7 +149,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.0,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -153,10 +159,10 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.0,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.0889,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_diameter": 0.45,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -172,7 +178,7 @@
       "teardrop_parameters": [
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 0,
+          "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -183,7 +189,7 @@
         },
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 0,
+          "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -194,7 +200,7 @@
         },
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 0,
+          "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -204,7 +210,13 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.25,
+        0.3,
+        0.5,
+        0.75
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -231,7 +243,20 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.6858,
+          "drill": 0.3302
+        },
+        {
+          "diameter": 0.889,
+          "drill": 0.381
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -527,21 +552,21 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
-        "diff_pair_gap": 0.25,
+        "clearance": 0.127,
+        "diff_pair_gap": 0.254,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.1524,
         "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
+        "microvia_diameter": 0.6858,
+        "microvia_drill": 0.3302,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.254,
         "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3,
+        "via_diameter": 0.6858,
+        "via_drill": 0.3302,
         "wire_width": 6
       }
     ],
@@ -925,7 +950,7 @@
         "uuid": "20b300f4-611e-48a6-aaa6-9033662ecd14"
       }
     ],
-    "used_designators": "U20-21,U24-28,PSU1,#PWR1-2,#PWR4-6,#PWR8-12,#PWR15-21,#PWR27,#PWR36,#PWR38-39,#PWR79,#PWR85-86,#PWR106-107,#PWR110-116,#PWR118-119,#PWR124,#PWR128,#PWR130-135,#PWR153-159,#PWR161-196,L3-4,C2-3,C5-10,C15-17,C20-26,C41,C45-46,C60,C69-79,IC1-3,R3-4,R6-8,R12,R22-24,R26-27,R29-30,R32-33,R36-38,R49-55,R64-65,R67,R69-70,R73-74,R77-99,PS3,D3-15,TP23,TP75-77,J12,J14-19,Q1,Q3-5,FL2-3,H1-2,H9-12,S2",
+    "used_designators": "U20-21,U24-28,PSU1,#PWR1-2,#PWR4-6,#PWR8-12,#PWR15-21,#PWR27,#PWR36,#PWR38-39,#PWR67,#PWR69-70,#PWR79,#PWR85-86,#PWR90,#PWR106-107,#PWR110-116,#PWR118-119,#PWR124,#PWR128,#PWR130-135,#PWR153-159,#PWR161-196,L3-4,C2-3,C5-10,C15-17,C20-26,C41,C45-46,C60,C69-79,IC1-3,R3-4,R6-9,R12-13,R22-24,R26-30,R32-33,R36-38,R49-55,R64-65,R67,R69-70,R73-74,R77-99,PS3,D3-15,TP23,TP75-77,J12,J14-19,Q1,Q3-5,FL2-3,H1-2,H7,H9-12,S2,S4-5,F1,F4-5",
     "variants": []
   },
   "sheets": [
