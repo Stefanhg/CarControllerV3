@@ -412,6 +412,12 @@
 		(uuid "ad9d9ddb-ce6f-4382-9114-6488f4d6f0ab")
 	)
 	(junction
+		(at 115.57 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2939c886-bf7d-4d77-a816-904e2d7e8feb")
+	)
+	(junction
 		(at 115.57 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -429,6 +435,12 @@
 		(color 0 0 0 0)
 		(uuid "b5a55e5a-0f99-44bd-b249-d0249732188b")
 	)
+	(junction
+		(at 133.35 185.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dcf6514c-b34a-4525-9854-42ed9745d595")
+	)
 	(wire
 		(pts
 			(xy 120.65 168.91) (xy 115.57 168.91)
@@ -438,6 +450,16 @@
 			(type default)
 		)
 		(uuid "148d46b8-f477-4d2f-b62f-b53e6cb82778")
+	)
+	(wire
+		(pts
+			(xy 115.57 186.69) (xy 120.65 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b18d434-bcf8-4e3b-bed1-cd75fb035b04")
 	)
 	(wire
 		(pts
@@ -461,13 +483,13 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 189.23) (xy 115.57 176.53)
+			(xy 135.89 185.42) (xy 133.35 185.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "58489f6f-0975-4a09-838c-fadaa5e076f5")
+		(uuid "56c222ce-2c42-4aba-b93d-f5bf82747ce2")
 	)
 	(wire
 		(pts
@@ -491,13 +513,43 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 177.8) (xy 133.35 189.23)
+			(xy 115.57 186.69) (xy 115.57 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "958fc2d7-aead-4498-a98e-2e48a249f4ed")
+	)
+	(wire
+		(pts
+			(xy 115.57 176.53) (xy 115.57 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad331bf4-3c49-4ee7-bc02-cc6a1110f6af")
+	)
+	(wire
+		(pts
+			(xy 133.35 177.8) (xy 133.35 185.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bceee4d3-cc37-424c-9ab8-6d2110fbce5f")
+	)
+	(wire
+		(pts
+			(xy 133.35 185.42) (xy 133.35 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2f5f3fd-d551-4274-9f2e-1476a50cd345")
 	)
 	(wire
 		(pts
@@ -620,6 +672,82 @@
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14"
 					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "holes2:hole_3.2x6.2_PTH")
+		(at 138.43 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "457e2cf7-c18f-4e07-a23d-e6728827d657")
+		(property "Reference" "H7"
+			(at 138.43 182.626 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 138.43 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "holes:Hole PTH M3.2x6.2mm"
+			(at 138.43 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "3.2x6mm PTH"
+			(at 138.684 188.214 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 138.43 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72564508-be99-491f-b293-efea32f3efe6")
+		)
+		(instances
+			(project "CarControllerV3"
+				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14"
+					(reference "H7")
 					(unit 1)
 				)
 			)
@@ -774,6 +902,82 @@
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "holes:3.2mm_hole_plated")
+		(at 123.19 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7340d613-ac4b-40c0-868b-e2d2e075ae31")
+		(property "Reference" "H8"
+			(at 123.19 183.896 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.2mm"
+			(at 123.444 189.484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprints:3.2mm_plated"
+			(at 122.936 189.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 123.19 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "90aaa3a8-07db-4233-b41c-c8b87c57ceee")
+		)
+		(instances
+			(project "CarControllerV3"
+				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14"
+					(reference "H8")
 					(unit 1)
 				)
 			)

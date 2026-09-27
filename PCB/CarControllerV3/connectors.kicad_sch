@@ -11349,7 +11349,7 @@
 			)
 		)
 		(property "Value" "649012227222"
-			(at 158.4 118.43 0)
+			(at 151.638 136.144 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13731,7 +13731,7 @@
 			)
 		)
 		(property "Value" "649012227222"
-			(at 158.4 44.77 0)
+			(at 158.4 44.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

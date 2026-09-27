@@ -532,7 +532,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "6120XX21621_61201621621:6120XX21621_61201621621"
+		(symbol "6120XX21721_61201621721:6120XX21721_61201621721"
 			(pin_names
 				(offset 1.016)
 			)
@@ -542,28 +542,28 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at -11.34 0.35 0)
+				(at 11.12 0.85 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right bottom)
+					(justify left bottom)
 				)
 			)
-			(property "Value" "2x16"
-				(at -11.2 -1.87 0)
+			(property "Value" "6120XX21721_61201621721"
+				(at 11.16 -1.07 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right bottom)
+					(justify left bottom)
 				)
 			)
-			(property "Footprint" "footprints:61201621621"
+			(property "Footprint" "6120XX21721_61201621721:61201621721"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -586,18 +586,7 @@
 					)
 				)
 			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MF" "Würth Elektronik"
+			(property "Description" "WR-BHD 2.54mm Male Angled Box Header"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -609,7 +598,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Description_1" "\n                        \n                            Connector Header Through Hole 16 position 0.100 (2.54mm)\n                        \n"
+			(property "MF" "Wurth Elektronik"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -645,7 +634,7 @@
 					(justify bottom)
 				)
 			)
-			(property "SnapEDA_Link" "https://www.snapeda.com/parts/61201621621/W%25C3%25BCrth+Elektronik+Midcom/view-part/?ref=snap"
+			(property "SnapEDA_Link" "https://www.snapeda.com/parts/61201621721/Wurth+Electronics/view-part/?ref=snap"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -657,7 +646,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MP" "61201621621"
+			(property "MP" "61201621721"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -681,7 +670,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Check_prices" "https://www.snapeda.com/parts/61201621621/W%25C3%25BCrth+Elektronik+Midcom/view-part/?ref=eda"
+			(property "Check_prices" "https://www.snapeda.com/parts/61201621721/Wurth+Electronics/view-part/?ref=eda"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -693,16 +682,62 @@
 					(justify bottom)
 				)
 			)
-			(symbol "6120XX21621_61201621621_0_0"
+			(symbol "6120XX21721_61201621721_0_0"
 				(rectangle
-					(start -10.16 -2.54)
-					(end 12.7 2.54)
+					(start -12.7 -2.54)
+					(end 10.16 2.54)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
+					)
+				)
+				(circle
+					(center -10.16 1.27)
+					(radius 0.254)
+					(stroke
+						(width 0.635)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 1.27) (xy -10.16 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -10.16 -1.27)
+					(radius 0.254)
+					(stroke
+						(width 0.635)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 -1.27) (xy -10.16 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(circle
@@ -1027,54 +1062,8 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 10.16 1.27) (xy 10.16 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 10.16 1.27)
-					(radius 0.254)
-					(stroke
-						(width 0.635)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 -1.27) (xy 10.16 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 10.16 -1.27)
-					(radius 0.254)
-					(stroke
-						(width 0.635)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin passive line
-					(at -7.62 -5.08 90)
+					(at 7.62 5.08 270)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1092,7 +1081,7 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 5.08 270)
+					(at 7.62 -5.08 90)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1110,7 +1099,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -5.08 90)
+					(at 5.08 5.08 270)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1128,7 +1117,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 5.08 270)
+					(at 5.08 -5.08 90)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1146,7 +1135,7 @@
 					)
 				)
 				(pin passive line
-					(at -2.54 -5.08 90)
+					(at 2.54 5.08 270)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1164,7 +1153,7 @@
 					)
 				)
 				(pin passive line
-					(at -2.54 5.08 270)
+					(at 2.54 -5.08 90)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1182,7 +1171,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -5.08 90)
+					(at 0 5.08 270)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1200,7 +1189,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 5.08 270)
+					(at 0 -5.08 90)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1218,7 +1207,7 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 -5.08 90)
+					(at -2.54 5.08 270)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1236,7 +1225,7 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 5.08 270)
+					(at -2.54 -5.08 90)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1254,7 +1243,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 -5.08 90)
+					(at -5.08 5.08 270)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1272,7 +1261,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 5.08 270)
+					(at -5.08 -5.08 90)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1290,7 +1279,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -5.08 90)
+					(at -7.62 5.08 270)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1308,7 +1297,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 5.08 270)
+					(at -7.62 -5.08 90)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1326,7 +1315,7 @@
 					)
 				)
 				(pin passive line
-					(at 10.16 -5.08 90)
+					(at -10.16 5.08 270)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1344,7 +1333,7 @@
 					)
 				)
 				(pin passive line
-					(at 10.16 5.08 270)
+					(at -10.16 -5.08 90)
 					(length 2.54)
 					(name ""
 						(effects
@@ -11709,6 +11698,226 @@
 		)
 	)
 	(symbol
+		(lib_id "6120XX21721_61201621721:6120XX21721_61201621721")
+		(at 92.71 156.21 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9afc855b-7c9f-4d37-ac46-2417fbbe98dc")
+		(property "Reference" "J6"
+			(at 91.44 144.018 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "2x16"
+			(at 90.678 169.926 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "6120XX21721_61201621721:61201621721"
+			(at 92.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "WR-BHD 2.54mm Male Angled Box Header"
+			(at 92.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Wurth Elektronik"
+			(at 92.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description_1" "\n                        \n                            Connector Header Through Hole 16 position 0.100 (2.54mm)\n                        \n"
+			(at 92.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 92.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 92.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/61201621721/Wurth+Electronics/view-part/?ref=snap"
+			(at 92.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "61201621721"
+			(at 92.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 92.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/61201621721/Wurth+Electronics/view-part/?ref=eda"
+			(at 92.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "8"
+			(uuid "8e062a88-0c5f-4d99-8462-f92f3961d39c")
+		)
+		(pin "9"
+			(uuid "ec8d35c0-6269-4d88-adc3-ad0c7a97804d")
+		)
+		(pin "5"
+			(uuid "07b9534b-b9e4-4d87-824a-377b63c650bd")
+		)
+		(pin "2"
+			(uuid "950da7a4-f1f9-40fc-b3e8-b76ea8aac205")
+		)
+		(pin "3"
+			(uuid "92f17e05-fab6-4284-9f0a-af97739fb5b9")
+		)
+		(pin "6"
+			(uuid "e6f1823d-d0ad-49cb-99a1-0288ecd1536e")
+		)
+		(pin "7"
+			(uuid "0f503e2c-2b9a-4c3c-a27f-a430febe597d")
+		)
+		(pin "4"
+			(uuid "337d8dcf-0233-4117-a445-ab00c5637954")
+		)
+		(pin "11"
+			(uuid "420fb0c8-0745-44c4-9609-a8aa6b4c302d")
+		)
+		(pin "10"
+			(uuid "94a9198a-68e4-47fc-a66b-b3b648562348")
+		)
+		(pin "15"
+			(uuid "256f688c-33da-44d4-9577-5a5bff4d14a6")
+		)
+		(pin "13"
+			(uuid "5f8555ba-3cf3-4626-82a8-dac191195860")
+		)
+		(pin "14"
+			(uuid "840e9820-ab2c-42b8-8f97-9b3f33bf9d55")
+		)
+		(pin "1"
+			(uuid "0e290696-e707-4941-909f-92341243bd3c")
+		)
+		(pin "12"
+			(uuid "b597867e-f950-4de6-998d-c87de62ce603")
+		)
+		(pin "16"
+			(uuid "116c0115-c615-433b-a5cf-6fbdfe9d4cd4")
+		)
+		(instances
+			(project "CarControllerV3"
+				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/55881e0b-9c28-44b8-9da6-521b5d05b332"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CC0603:CC0603KRX7R0BB103")
 		(at 146.05 184.15 90)
 		(unit 1)
@@ -11914,226 +12123,6 @@
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/55881e0b-9c28-44b8-9da6-521b5d05b332"
 					(reference "C61")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "6120XX21621_61201621621:6120XX21621_61201621621")
-		(at 92.71 156.21 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a655a126-dfd3-4a97-bed5-ccbcaf6d107b")
-		(property "Reference" "J6"
-			(at 92.71 143.256 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "2x16"
-			(at 95.504 145.288 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "footprints:61201621621"
-			(at 92.71 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 92.71 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MF" "Würth Elektronik"
-			(at 92.71 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description_1" "\n                        \n                            Connector Header Through Hole 16 position 0.100 (2.54mm)\n                        \n"
-			(at 92.71 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "None"
-			(at 92.71 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Price" "None"
-			(at 92.71 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/61201621621/W%25C3%25BCrth+Elektronik+Midcom/view-part/?ref=snap"
-			(at 92.71 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MP" "61201621621"
-			(at 92.71 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 92.71 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/61201621621/W%25C3%25BCrth+Elektronik+Midcom/view-part/?ref=eda"
-			(at 92.71 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "8"
-			(uuid "65da8da5-7aa7-4c21-8ab6-cde2a965ea8c")
-		)
-		(pin "9"
-			(uuid "91bfc831-63c1-485b-94ad-024fb781d4b3")
-		)
-		(pin "5"
-			(uuid "36352812-5670-4f58-b766-df526ef9958b")
-		)
-		(pin "2"
-			(uuid "40c7a87e-153a-46a6-a6d6-2d0298b16833")
-		)
-		(pin "3"
-			(uuid "b4028f18-383f-44f3-bf7f-90f544f45810")
-		)
-		(pin "6"
-			(uuid "bde48aa4-50dc-499c-8d98-10558eaa8d29")
-		)
-		(pin "7"
-			(uuid "a5f1c627-5707-4865-bd1a-fed9a89f91e8")
-		)
-		(pin "4"
-			(uuid "584a4c5c-d7ce-4065-ba9f-83577debc038")
-		)
-		(pin "11"
-			(uuid "611705ed-d1bd-4908-bcc6-bbe448e98d2a")
-		)
-		(pin "10"
-			(uuid "fbf5a090-dbb2-4158-a303-dea7b668a43a")
-		)
-		(pin "15"
-			(uuid "15a99590-f30e-4834-9c07-25a25de6a50e")
-		)
-		(pin "13"
-			(uuid "54846024-8d45-49b6-8203-dc712632210c")
-		)
-		(pin "14"
-			(uuid "459ad5f3-1fa6-4b68-8e94-77f7aa41fe1e")
-		)
-		(pin "1"
-			(uuid "4e02405e-23f6-4fb6-8fb3-89f2f3361aba")
-		)
-		(pin "12"
-			(uuid "ffffebd6-bb86-43b5-9e03-426bed222a5c")
-		)
-		(pin "16"
-			(uuid "d63fba32-7ff3-40f0-ab5e-63765260181d")
-		)
-		(instances
-			(project "CarControllerV3"
-				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/55881e0b-9c28-44b8-9da6-521b5d05b332"
-					(reference "J6")
 					(unit 1)
 				)
 			)

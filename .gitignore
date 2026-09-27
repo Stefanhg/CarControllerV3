@@ -7,3 +7,5 @@ kicad-happy-main/
 *.FCBak
 *.lck
 *.bak
+*.kicad_prl
+_autosave-*
