@@ -76,7 +76,56 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "assertion_failure|228680000|44230000|c4e28091-ce34-48be-9086-9caa8f839064|00000000-0000-0000-0000-000000000000",
+          "Accepted, but may be flagged by JLC"
+        ],
+        [
+          "assertion_failure|34680000|44230000|e1968185-d0eb-4561-9f01-0f4a7a880841|00000000-0000-0000-0000-000000000000",
+          "Accepted, but may be flagged by JLC"
+        ],
+        [
+          "silk_edge_clearance|102200000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|4feca410-9875-4cf8-bfeb-01b53e1c7c69",
+          ""
+        ],
+        [
+          "silk_edge_clearance|128800000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|6c5ab940-f5c8-438c-b65e-3319bdd828f7",
+          ""
+        ],
+        [
+          "silk_edge_clearance|136200000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|207f3059-50ad-44c9-96f4-1a95d30827d5",
+          ""
+        ],
+        [
+          "silk_edge_clearance|162800000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|3a079c74-99bf-4e8a-b514-64095e911345",
+          ""
+        ],
+        [
+          "silk_edge_clearance|166200000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|faf0e88e-1147-4977-82ac-6b84552074dc",
+          ""
+        ],
+        [
+          "silk_edge_clearance|192800000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|db1453b4-ed87-4efe-ac4a-32a86d770915",
+          ""
+        ],
+        [
+          "silk_edge_clearance|42700000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|e1856fbd-00cb-4a1f-8999-da161658fe8a",
+          ""
+        ],
+        [
+          "silk_edge_clearance|69300000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|048fcadb-f134-48bd-91b2-202c700476d5",
+          ""
+        ],
+        [
+          "silk_edge_clearance|72200000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|61736a2e-0a7b-4762-8bb1-c5c87988372a",
+          ""
+        ],
+        [
+          "silk_edge_clearance|98800000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|f696fabe-d96f-4fcd-abcf-a3f22fbaea79",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -212,10 +261,12 @@
       ],
       "track_widths": [
         0.0,
+        0.2,
         0.25,
         0.3,
         0.5,
-        0.75
+        0.75,
+        1.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -950,7 +1001,7 @@
         "uuid": "20b300f4-611e-48a6-aaa6-9033662ecd14"
       }
     ],
-    "used_designators": "U20-21,U24-28,PSU1,#PWR1-2,#PWR4-6,#PWR8-12,#PWR15-21,#PWR27,#PWR36,#PWR38-39,#PWR67,#PWR69-70,#PWR79,#PWR85-86,#PWR90,#PWR106-107,#PWR110-116,#PWR118-119,#PWR124,#PWR128,#PWR130-135,#PWR153-159,#PWR161-196,L3-4,C2-3,C5-10,C15-17,C20-26,C41,C45-46,C60,C69-79,IC1-3,R3-4,R6-9,R12-13,R22-24,R26-30,R32-33,R36-38,R49-55,R64-65,R67,R69-70,R73-74,R77-99,PS3,D3-15,TP23,TP75-77,J12,J14-19,Q1,Q3-5,FL2-3,H1-2,H7,H9-12,S2,S4-5,F1,F4-5",
+    "used_designators": "U1,U20-21,U24-28,PSU1,#PWR1-2,#PWR4-6,#PWR8-12,#PWR15-21,#PWR27,#PWR36-39,#PWR67,#PWR69-70,#PWR79,#PWR85-86,#PWR90,#PWR106-107,#PWR110-116,#PWR118-119,#PWR124,#PWR128,#PWR130-135,#PWR153-159,#PWR161-196,L3-4,C2-3,C5-11,C15-17,C20-26,C41,C45-46,C60,C69-79,IC1-3,R3-4,R6-9,R12-14,R22-24,R26-30,R32-33,R36-38,R41,R49-55,R64-65,R67,R69-70,R73-74,R77-99,PS3,D3-15,TP23,TP75-77,J12,J14-19,Q1,Q3-5,FL2-3,H1-2,H7,H9-12,S2,S4-5,F1,F4-5",
     "variants": []
   },
   "sheets": [

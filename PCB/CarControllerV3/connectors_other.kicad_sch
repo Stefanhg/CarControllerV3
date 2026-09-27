@@ -1052,171 +1052,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "C1206X222KGRACTU:C1206X222KGRACTU"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.143 1.143)
-					)
-				)
-			)
-			(property "Value" "2.2n 2kV"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.143 1.143)
-					)
-				)
-			)
-			(property "Footprint" "footprints:C1206X222KGRACTU-CAP3216X125N"
-				(at 0.762 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 0.508 0.508)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*CAP3216X125N*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C1206X222KGRACTU_1_0"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -0.381 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.381 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C1206X222KGRACTU_1_1"
-				(rectangle
-					(start -0.8636 2.032)
-					(end -0.3556 -2.032)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.3556 2.032)
-					(end 0.8636 -2.0066)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin passive line
-					(at -2.54 0 0)
-					(length 0)
-					(name "C1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 0)
-					(name "C2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "CC0603:CC0603KRX7R0BB104"
 			(pin_numbers
 				(hide yes)
@@ -5888,22 +5723,10 @@
 		(uuid "f3d2312f-149c-47f1-8ac9-54ddb741f5b6")
 	)
 	(junction
-		(at 20.32 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "015dc96f-99e5-4dc4-938d-f7be320172eb")
-	)
-	(junction
 		(at 45.72 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1d90604d-538e-4338-bd72-0419af986034")
-	)
-	(junction
-		(at 20.32 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2ac64fa6-1a86-4f92-998d-ab8cd9aeeed3")
 	)
 	(junction
 		(at 138.43 26.67)
@@ -5942,6 +5765,12 @@
 		(uuid "befd1b33-2538-4cf0-a585-b3fbd6f3d3a6")
 	)
 	(junction
+		(at 25.4 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4ea68f2-4031-4ac8-acb7-fcd4163dd6d4")
+	)
+	(junction
 		(at 147.32 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5952,6 +5781,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d6c39864-9494-478d-b015-88045be9ff2d")
+	)
+	(junction
+		(at 20.32 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e23c3726-b883-4c7d-83cb-db5025659c36")
 	)
 	(junction
 		(at 121.92 26.67)
@@ -6010,6 +5845,16 @@
 			(type default)
 		)
 		(uuid "023af24a-5066-45a1-a24f-e928c5e54d2e")
+	)
+	(wire
+		(pts
+			(xy 20.32 54.61) (xy 20.32 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "036ba7c0-fcbe-4486-ac74-15598f95c421")
 	)
 	(wire
 		(pts
@@ -6383,16 +6228,6 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 66.04) (xy 20.32 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c9f98c6-1ee2-433a-86fd-dfecc7222609")
-	)
-	(wire
-		(pts
 			(xy 147.32 34.29) (xy 147.32 36.83)
 		)
 		(stroke
@@ -6443,7 +6278,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 59.69) (xy 20.32 60.96)
+			(xy 20.32 57.15) (xy 20.32 68.58)
 		)
 		(stroke
 			(width 0)
@@ -6463,16 +6298,6 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 67.31) (xy 20.32 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69898482-c591-4473-b986-67f88c585965")
-	)
-	(wire
-		(pts
 			(xy 218.44 41.91) (xy 220.98 41.91)
 		)
 		(stroke
@@ -6480,16 +6305,6 @@
 			(type default)
 		)
 		(uuid "72a84a1b-5160-463e-bfe9-8be56a7729f7")
-	)
-	(wire
-		(pts
-			(xy 29.21 66.04) (xy 29.21 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73b98111-239a-4399-acc3-e89f7cf823dc")
 	)
 	(wire
 		(pts
@@ -6603,16 +6418,6 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 60.96) (xy 29.21 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8923f914-cbfd-444c-a67d-0555ce33238b")
-	)
-	(wire
-		(pts
 			(xy 73.66 40.64) (xy 71.12 40.64)
 		)
 		(stroke
@@ -6620,16 +6425,6 @@
 			(type default)
 		)
 		(uuid "897a3600-5754-4bb2-bb0c-1a36f92d9988")
-	)
-	(wire
-		(pts
-			(xy 20.32 67.31) (xy 29.21 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8abdfcda-6e0e-4a7f-8b08-8dc3f9af25e6")
 	)
 	(wire
 		(pts
@@ -6673,6 +6468,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 52.07) (xy 25.4 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c45a3f5-a063-4a84-947c-aa0d10ca1cf1")
+	)
+	(wire
+		(pts
 			(xy 105.41 24.13) (xy 105.41 26.67)
 		)
 		(stroke
@@ -6700,6 +6505,36 @@
 			(type default)
 		)
 		(uuid "a46e293f-d990-4117-8c27-9f2e514fbb17")
+	)
+	(wire
+		(pts
+			(xy 31.75 54.61) (xy 25.4 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5e42e87-85c1-47c8-865b-601d5b8ab279")
+	)
+	(wire
+		(pts
+			(xy 31.75 52.07) (xy 31.75 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a796f03d-e368-4b35-becc-3bfb3a7ef64f")
+	)
+	(wire
+		(pts
+			(xy 25.4 54.61) (xy 20.32 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a92f1dd3-06b4-450f-902d-af7a6bd3fe28")
 	)
 	(wire
 		(pts
@@ -6840,16 +6675,6 @@
 			(type default)
 		)
 		(uuid "c6fe6daf-7e1c-4396-a44c-1ac5582d5c54")
-	)
-	(wire
-		(pts
-			(xy 20.32 57.15) (xy 20.32 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6ffe1cd-a57b-42d8-b74e-a47ccd10f831")
 	)
 	(wire
 		(pts
@@ -7030,16 +6855,6 @@
 			(type default)
 		)
 		(uuid "fe48fc3a-d30a-44b2-ba55-f3a9c6c36653")
-	)
-	(wire
-		(pts
-			(xy 29.21 59.69) (xy 20.32 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffab9699-13fa-4fd3-8753-87bbdb156378")
 	)
 	(wire
 		(pts
@@ -9021,85 +8836,6 @@
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/6b3da91f-3ca4-4e4a-8dbc-f8bd3011f990"
 					(reference "#PWR81")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "C1206X222KGRACTU:C1206X222KGRACTU")
-		(at 29.21 63.5 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "38471e61-77c0-42f6-b6b5-ecd3815a1064")
-		(property "Reference" "C54"
-			(at 31.75 61.722 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.143 1.143)
-				)
-			)
-		)
-		(property "Value" "2.2n 2kV"
-			(at 34.036 65.786 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.143 1.143)
-				)
-			)
-		)
-		(property "Footprint" "footprints:C1206X222KGRACTU-CAP3216X125N"
-			(at 25.4 62.738 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 29.21 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 29.21 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "377fbec4-5452-401e-b74c-620d43e8888a")
-		)
-		(pin "2"
-			(uuid "dc2542b5-8ae9-4069-8927-dcdf2c666bf3")
-		)
-		(instances
-			(project "CarControllerV3"
-				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/6b3da91f-3ca4-4e4a-8dbc-f8bd3011f990"
-					(reference "C54")
 					(unit 1)
 				)
 			)
@@ -11428,85 +11164,6 @@
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/6b3da91f-3ca4-4e4a-8dbc-f8bd3011f990"
 					(reference "#PWR120")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "C1206X222KGRACTU:C1206X222KGRACTU")
-		(at 20.32 63.5 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c4a9e27d-5c34-4b5d-80f0-388ecfe0f7f2")
-		(property "Reference" "C53"
-			(at 22.86 61.722 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.143 1.143)
-				)
-			)
-		)
-		(property "Value" "2.2n 2kV"
-			(at 24.892 65.786 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.143 1.143)
-				)
-			)
-		)
-		(property "Footprint" "footprints:C1206X222KGRACTU-CAP3216X125N"
-			(at 16.51 62.738 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 20.32 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 20.32 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "23a2e609-2abe-496b-8f98-c6b8d7fa1e51")
-		)
-		(pin "2"
-			(uuid "de6744b2-129c-4b09-866e-0c9a19e06f35")
-		)
-		(instances
-			(project "CarControllerV3"
-				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14/6b3da91f-3ca4-4e4a-8dbc-f8bd3011f990"
-					(reference "C53")
 					(unit 1)
 				)
 			)
