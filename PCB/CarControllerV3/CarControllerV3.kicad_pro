@@ -78,6 +78,14 @@
       ],
       "drc_exclusions": [
         [
+          "assertion_failure|228680000|44230000|c4e28091-ce34-48be-9086-9caa8f839064|00000000-0000-0000-0000-000000000000",
+          "Accepted - again"
+        ],
+        [
+          "assertion_failure|34680000|44230000|e1968185-d0eb-4561-9f01-0f4a7a880841|00000000-0000-0000-0000-000000000000",
+          "Accepted - again"
+        ],
+        [
           "silk_edge_clearance|102200000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|4feca410-9875-4cf8-bfeb-01b53e1c7c69",
           ""
         ],
@@ -100,6 +108,14 @@
         [
           "silk_edge_clearance|192800000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|db1453b4-ed87-4efe-ac4a-32a86d770915",
           ""
+        ],
+        [
+          "silk_edge_clearance|202620000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|5dbcd3cf-e7f0-4ae7-b2d3-864dd7f19886",
+          "Accepted"
+        ],
+        [
+          "silk_edge_clearance|230800000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|51877ce5-d5ee-4124-92a6-f172a6bb9692",
+          "Accepted"
         ],
         [
           "silk_edge_clearance|42700000|29000000|8ff8bcf5-2985-49f4-8b9d-311b7023489c|e1856fbd-00cb-4a1f-8999-da161658fe8a",
