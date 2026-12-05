@@ -1,0 +1,11 @@
+(version 1)
+
+(rule "Allow one spoke on castellated MOD1 pad 13"
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('MOD1') && A.Pad_Number == '13'")
+    (constraint min_resolved_spokes 1)
+)
+
+(rule "Allow one spoke on IC2 pad 2"
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('IC2') && A.Pad_Number == '2'")
+    (constraint min_resolved_spokes 1)
+)
