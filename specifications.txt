@@ -31,7 +31,7 @@ Display
   Note: Needs I2C
 
 Commands
-- Support for setting kilometer number in EEPROM
+- Support for setting mileage number in EEPROM
 
 Formfactor
 - Pin compatible with old CarController 

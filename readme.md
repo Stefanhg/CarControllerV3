@@ -1,55 +1,57 @@
-CarController V3
-================
+# CarController V3
 
-This project is the open source CarController V3, 
-A controller for Kewet and Buddy electric cars.
-Goal is to move the core functions of the old CarController into a new system and 
-design expansion modules you can use via CAN bus to add new functionality to your car.
+An open-source controller for Kewet and Buddy electric cars. This project modernizes the core functions of the original CarController into a new system with CAN bus-based expansion modules for adding functionality to your vehicle.
 
-Software will expose as many of the functionalities as possible via CAN bus to allow other devices to control the car and make decisions based on the information provided by the CarController.
+The software exposes as many functionalities as possible via CAN bus, allowing other devices to control the car and make decisions based on information provided by the CarController.
 
-Architecture
-------------
+## Architecture
 
-Simplified overview of the CarController V3 architecture
-(![Image from Documentation/diagrams/simplified_overview.drawio.png](Documentation/diagrams/simplified_overview.drawio.png))
+Simplified overview of the CarController V3 architecture:
 
-It implements the old functions of the CarController like display, relay support and 
-various analog inputs and outputs. It also includes the low voltage side measurements.
-All high-voltage measurements are done by a module you can install, but are not required unless no BMS is connected to the CarController.
+![CarController V3 Architecture](Documentation/diagrams/simplified_overview.png)
 
-Hardware overview
------------------
+The system implements core CarController functions including display, relay support, and various analog inputs and outputs. It includes low voltage side measurements, with high-voltage measurements handled by optional modules that can be installed as needed.
 
-Software overview
------------------
+## Specifications
+### Low Voltage Side
+- **Input Range:** 8V to 14V
+- **Current Rating:** 500 mA
+- **Onboard Supplies:**
+  - 5V @ todo current rating
+  - 3.3V @ TODO current rating
+  - -12V @ 20 mA
 
-Specifications
---------------
-Low voltage side:
-Designed for 8V to 14V
-Current rating: 500mA
+### High Voltage Side
+- **Input Range:** 48V to 150V (supports motor replacement kits up to 144V)
+- **Current Rating:** 0.1A (measurements only)
 
-High voltage side:
-Designed for 48V to 150v
-current rating: 0.1A, only used for measurements.
+### Mechanical Compatibility
+- Compatible with aluminum enclosure (V1 CarController)
+- Compatible with black plastic enclosure (V2 CarController)
 
-Note:
-150v decided by adding support for the motor replacement kit (motor can handle 144v)+ headroom
-https://www.kit-elec-shop.com/gb/about-the-me2401/5937-synchronous-motor-me2401-pmsm-brushless-20kw-hollow-axis.html
+## BMS (Battery Management System)
 
-Onboard voltages:
-5V, rated for 2A
-3.3V, rated for 1A
--12V, rated for 20mA
+A key feature of the V3 is the ability to connect an external BMS via RS485 or UART. If no BMS is connected, an optional ADC board module can be installed to measure voltage and current, with all data exposed via CAN bus.
 
-Mechanical:
-Compatible with the Alluminium enclosure / V1 CarController
-Compatible with the black CarController / V2 CarController
+## PCBs
 
-BMS
----
-One of the key features of the V3 CC is to be able to connect an external BMS via RS485 or UART.
+### CarControllerV3 (Main)
+The primary PCB for the CarController.
 
-If no BMS is connected, you can install a ADC-board module in the CarController to add support for measuring the old voltage and current. They will still be exposed via CAN bus to allow other devices to control the car and make decisions based on the information provided by the CarController.
+### BMS_CAN_MOD
+A module for connecting a BMS to the CarController over CAN bus. Supports:
+- UART (3.3V / 5V)
+- RS485
+- CAN bus (direct connection)
 
+### BMS_EXTERNAL
+Experimental module for integrating legacy BMS functionality. Currently in development.
+
+## Tools & Plugins
+
+### KiCad Plugins
+- **Fabrication Tool** – Generates production packages
+- **Via Stitching** – PCB via stitching
+
+### AI-Assisted Review
+- **Kicad-happy** – Project design review and analysis
