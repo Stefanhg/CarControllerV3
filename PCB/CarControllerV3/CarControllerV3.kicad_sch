@@ -602,8 +602,8 @@
 		(uuid "f54c14db-3ff5-4e57-a770-c96d9daa494b")
 	)
 	(symbol
-		(lib_id "holes2:hole_3.2x6.2_PTH")
-		(at 153.67 176.53 180)
+		(lib_id "holes:3.2mm_hole_plated")
+		(at 123.19 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -611,9 +611,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "17975ee5-815a-492f-aee9-42aa03c66721")
-		(property "Reference" "H2"
-			(at 153.67 179.324 0)
+		(uuid "09187449-9bed-433a-9411-64be24f19adc")
+		(property "Reference" "H11"
+			(at 123.19 173.736 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -622,8 +622,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 153.67 176.53 0)
+		(property "Value" "3.2mm"
+			(at 123.444 179.324 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -632,8 +632,8 @@
 				)
 			)
 		)
-		(property "Footprint" "holes:Hole PTH M3.2x6.2mm"
-			(at 153.67 176.53 0)
+		(property "Footprint" "footprints:3.2mm_plated"
+			(at 122.936 179.324 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -643,8 +643,84 @@
 				)
 			)
 		)
-		(property "Datasheet" "3.2x6mm PTH"
+		(property "Datasheet" ""
+			(at 123.19 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 123.19 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b99c630-21a7-43c6-b58b-0f62ba35a196")
+		)
+		(instances
+			(project "CarControllerV3"
+				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14"
+					(reference "H11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "holes:3.2mm_hole_plated")
+		(at 153.67 176.53 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d7d636b-9f33-4422-b790-8083ebe4db22")
+		(property "Reference" "H12"
+			(at 153.67 179.324 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.2mm"
 			(at 153.416 173.736 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprints:3.2mm_plated"
+			(at 153.924 173.736 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -666,12 +742,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5e19ff37-a06d-466d-8aff-3ae468cf7e95")
+			(uuid "8769d4d6-d1bc-4f3f-9d74-61324e5c7632")
 		)
 		(instances
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14"
-					(reference "H2")
+					(reference "H12")
 					(unit 1)
 				)
 			)
@@ -1359,82 +1435,6 @@
 			(project "CarControllerV3"
 				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14"
 					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "holes2:hole_3.2x6.2_PTH")
-		(at 123.19 176.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "edf94895-ca48-49a0-bbf1-bad701f095ec")
-		(property "Reference" "H1"
-			(at 123.19 173.736 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 123.19 176.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "holes:Hole PTH M3.2x6.2mm"
-			(at 123.19 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "3.2x6mm PTH"
-			(at 123.444 179.324 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 123.19 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fafe6d0c-3862-45a7-977f-d0a5d8959ef2")
-		)
-		(instances
-			(project "CarControllerV3"
-				(path "/20b300f4-611e-48a6-aaa6-9033662ecd14"
-					(reference "H1")
 					(unit 1)
 				)
 			)

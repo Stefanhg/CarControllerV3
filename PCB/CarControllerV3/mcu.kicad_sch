@@ -7355,16 +7355,16 @@
 		(uuid "713f782e-913a-4b69-8428-136c294d4a42")
 	)
 	(no_connect
-		(at 140.97 55.88)
-		(uuid "75130951-3112-4b9f-be51-6b1cd817fab9")
-	)
-	(no_connect
 		(at 137.16 86.36)
 		(uuid "7fcffff7-f332-47c1-824d-0ec1dee528cc")
 	)
 	(no_connect
 		(at 137.16 114.3)
 		(uuid "80a5b153-0746-4ac9-9f68-145d1d55c029")
+	)
+	(no_connect
+		(at 140.97 25.4)
+		(uuid "8ca68bf4-a40f-45e0-8e28-749f62db4be0")
 	)
 	(no_connect
 		(at 137.16 93.98)
@@ -8900,6 +8900,16 @@
 		)
 		(uuid "c42bbcfd-69d1-4605-9d51-1d1c43980ff3")
 	)
+	(wire
+		(pts
+			(xy 138.43 55.88) (xy 140.97 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c54e4784-a3fe-4b64-9cfb-75fa96e31125")
+	)
 	(polyline
 		(pts
 			(xy 127 48.26) (xy 128.27 48.26)
@@ -9242,16 +9252,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 25.4) (xy 140.97 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8653dec-3d56-402c-89fa-07270632c015")
-	)
-	(wire
-		(pts
 			(xy 184.15 53.34) (xy 180.34 53.34)
 		)
 		(stroke
@@ -9403,30 +9403,6 @@
 		(uuid "00672013-ec6a-468d-8d04-d4f24b668b32")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 42.5534 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "SPEEDMODE_ANA_ADC"
-		(shape input)
-		(at 138.43 25.4 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "03cade47-b70b-42ea-8cb3-c4e612a1e1e4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.1249 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9747,6 +9723,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "SPEEDOMETER_SIG"
+		(shape input)
+		(at 138.43 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "43b40ec4-0565-4d74-a8d3-fb576078e1c3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 118.0279 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)

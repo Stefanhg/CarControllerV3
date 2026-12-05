@@ -9,3 +9,6 @@ kicad-happy-main/
 *.bak
 *.kicad_prl
 _autosave-*
+.agents/
+Modules/BMS_CAN_MOD/V1RA/BMS_CAN_MOD_V1RA/datasheets/
+_restore_backup*

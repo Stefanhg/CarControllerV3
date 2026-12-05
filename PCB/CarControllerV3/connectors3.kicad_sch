@@ -563,7 +563,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "6120XX21721_61201621721:61201621721"
+			(property "Footprint" "footprints:61201621721"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11719,7 +11719,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "2x16"
+		(property "Value" "6120XX21721_61201621721"
 			(at 90.678 169.926 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11730,7 +11730,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "6120XX21721_61201621721:61201621721"
+		(property "Footprint" "footprints:61201621721"
 			(at 92.71 156.21 0)
 			(hide yes)
 			(show_name no)
