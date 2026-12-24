@@ -17,7 +17,7 @@ Independent static analysis of the Kewet Citi-Jet 5 firmware, version 3.05, as a
 
 The original binary is deliberately not included in these notes. Obtain it from the source above; confirm permissions before redistributing firmware or third-party documentation. No firmware or EEPROM was modified during this analysis.
 
-Consolidated reference, 2026-12-23. Includes the original speed, EEPROM and firmware-map notes, plus the later ignition, reverse, and driving scheduler analysis.
+Consolidated reference, 2026-12-24. Includes the original speed, EEPROM and firmware-map notes, plus the later ignition, reverse, and driving scheduler analysis and relay protection findings.
 
 ## Contents
 
@@ -27,6 +27,7 @@ Consolidated reference, 2026-12-23. Includes the original speed, EEPROM and firm
 - [Ignition and digital inputs](#ignition-digital-inputs-and-connector-mapping)
 - [State 2 driving scheduler](#state-2-driving-scheduler)
 - [Reverse direction control](#reverse--direction-control-logic)
+- [Relay outputs and battery protection](#relay-outputs-and-battery-protection)
 - [Firmware map](#firmware-map-and-investigation-notes)
 - [Sources and contribution guidance](#sources-and-contribution-guidance)
 
@@ -392,7 +393,7 @@ flowchart TD
 The charging and driving names are inferred from the associated routines. The actual tests are:
 
 - While state 0, the code checks a signed 16-bit value at RAM 0x73–0x74 against -60 (less than) and P3.6 high before checking the ignition-like bit P3.5. If the first two conditions hold, it sets state 1, scheduler slot 2, the state-entry flag and reloads persistent data.
-- Otherwise, if RAM 0x60 bit 5 is clear, the code enters state 2 (0x3038–0x305B). It sets slot 4 and state-entry flag 0x65 bit 7, resets the speed filter at 0x38A8, validates EEPROM at 0x16D7 and reloads persistent values at 0x16E0. The entry code also tests a separate flag in RAM 0x65 to conditionally set output bit 0x62.3; its purpose is unresolved.
+- Otherwise, if RAM 0x60 bit 5 is clear, the code enters state 2 (0x3038–0x305B). It sets slot 4 and state-entry flag 0x65 bit 7, resets the speed filter at 0x38A8, validates EEPROM at 0x16D7 and reloads persistent values at 0x16E0. At 0x304C, entry restores cutoff output 0x62.3 if the empty-battery latch at 0x65.5 remains set.
 - In state 1, the exit test compares the signed 16-bit value against -15 (greater than, at 0x3060–0x307C); exact engineering units are not yet established.
 - In state 2, RAM 0x60 bit 5 becoming set triggers the exit path at 0x3081. The firmware clears the state bits, sets the entry flag for standby and scheduler slot 5, and invokes 0x4798 and 0x472A (battery-related interpretation).
 - On standby initialization at 0x3165, it clears output byte 0x62 bits 3, 6, 2 and passes zero to 0x5072, an output-related routine. The output-to-relay wiring and independent hardware ignition cutoff are not established.
@@ -419,7 +420,9 @@ flowchart TD
     J -->|4 or 6| M[Capacity processing or display]
     J -->|8| N[Update total and trip distance]
     J -->|12| O[Check operating state transition]
-    J -->|14 or 16| P[Additional battery or protection processing]
+    J -->|16| Cutoff[Empty-battery warning and cutoff]
+    Cutoff --> Q
+    J -->|14| P[Additional battery or protection processing]
     K --> Q[Common tail 0x2D0A]
     L --> Q
     M --> Q
@@ -445,14 +448,14 @@ The sparse switch table starts at 0x2B79 and is decoded by the helper at 0x0C46 
 
 | Slot | Target | Observed behavior |
 |---:|---|---|
-| 1, 3, 5, 7, 9, 11, 13, 15 | 0x2C74 | Calls 0x37B7, 0x2865, 0x29CE, direction routine 0x2EF9; possible capacity override of output bit 0x62.2; display or distance accumulation |
+| 1, 3, 5, 7, 9, 11, 13, 15 | 0x2C74 | Calls 0x37B7, 0x2865, 0x29CE, direction routine 0x2EF9; signed reserve override of output bit 0x62.2; display or distance accumulation |
 | 2, 10 | 0x2B95 / 0x2C4F | Calls 0x3566 for scheduled persistent saves, using secondary scheduler 0x5F |
 | 4 | 0x2B9B | Clamp capacity-like byte 0x71, calls 0x49C4 and 0x4B0F, writes external address 0xC600 and model-dependent output |
 | 6 | 0x2BD9 | Clear state-entry flag and update capacity indication via 0x27FD |
 | 8 | 0x2BEC | Check accumulated distance threshold and increment total/trip if crossed |
 | 12 | 0x2C55 | Call operating-state transition routine 0x300B |
 | 14 | 0x2C5B | Capacity-related display handling and call 0x419A |
-| 16 | 0x2C6E | Call 0x42CF; detailed semantics unresolved |
+| 16 | 0x2C6E | Call 0x42CF for empty-battery warning and cutoff |
 
 The common state-2 prefix begins at 0x2AB5, samples the hardware pulse counter, updates RAM 0x86–0x87 with the filtered result and stores TL0 snapshot at RAM 0x88. It then performs common calculations, calls 0x3697 and 0x4317, polls the trip reset via 0x572A and constructs a display-mode selector from RAM 0x61 into RAM 0x2A.
 
@@ -507,7 +510,7 @@ Table destinations were extracted directly from 0x2F2E and 0x2FA8 using the dens
 | 6 | 0 | 1 | 0 | 0x2FEE | no change | 0x2F72 | B2=1 |
 | 7 | 1 | 1 | 0 | 0x2FF0 | B2=1 | 0x2F7A | B2=1 if S < 200; B2=0 if S > 225; otherwise unchanged |
 
-S = unsigned processed speed in indirect RAM 0x86–0x87. The last case contains hysteresis (200/225 raw processed counts), not a verified road-speed limit. At 0x2FF8 the common direction tail may zero an additional output if model flag !=3 and output bit 0x62.3 is set. At 0x2C80–0x2C99 an additional capacity-like comparison can clear B2. These are reasons not to interpret the table as the full motor-permission policy.
+S = unsigned processed speed in indirect RAM 0x86–0x87. The last case contains hysteresis (200/225 raw processed counts), not a verified road-speed limit. At 0x2FF8 the common direction tail may zero an additional output if model flag !=3 and output bit 0x62.3 is set. At 0x2C80–0x2C99 a signed remaining-capacity value below −143335 clears B2. These are reasons not to interpret the table as the full motor-permission policy.
 
 ```mermaid
 stateDiagram-v2
@@ -529,34 +532,125 @@ The project owner reports having operated the Citi-Jet 6 successfully with an or
 - Verify the original and replacement behavior on an isolated bench: signal polarities, timer cadence, startup/shutdown, charger interlock, direction changes at low and high pulse counts, missing/invalid pulses, output feedback and fault handling. Do not energize traction from an unverified software clone.
 - Preserve existing EEPROM counters and actual vehicle mileage.
 
+## Relay outputs and battery protection
+
+The 2026-12-24 analysis supplied for EJ5_305.bin identifies five bits in the first output byte transmitted by 0x575D. The following thresholds and addresses come from that analysis. Connector assignments are inferred from the wiring diagram and firmware behavior. Shift-register outputs, driver polarity and actual contact operation still need board tracing.
+
+| RAM 0x62 | Mask | Likely function | Candidate contacts |
+|---|---|---|---|
+| B0 | 0x01 | Direction, clear for forward and set for reverse | JP3-10/11/12 |
+| B2 | 0x04 | Motor controller enable | JP4-1/2 |
+| B3 | 0x08 | Empty-battery cutoff | JP4-3/5 |
+| B4 | 0x10 | 12 V battery protection | JP5-4/6 |
+| B6 | 0x40 | Audible warning | Unknown |
+
+B1, B5 and B7 remain unassigned. Set and clear describe RAM values throughout this section.
+
+### Direction and motor enable
+
+MCU initialization defaults B0 to forward. Ignition off preserves B0. At 0x2EF9 a direction change requires processed count S ≤ 5 and a released accelerator under the inferred input mapping. A blocked change preserves B0 and clears B2. See the [raw truth table](#exact-raw-bit-truth-table) for all input combinations.
+
+Only the higher-count forward case with the accelerator pressed (index 7 at 0x2F7A) applies this hysteresis.
+
+| Processed count S | B2 action in this branch |
+|---|---|
+| Below 200 | Set |
+| 200 through 225 inclusive | Keep previous value |
+| Above 225 | Clear |
+
+Using the estimated display scale of 0.4648 km/h per count gives boundaries near 93 and 105 km/h. The supplied analysis cites a schematic description of shutdown near 100 km/h or on reserve exhaustion. Road-speed calibration remains unresolved.
+
+After direction processing, 0x2C80 clears B2 if signed remaining capacity falls below −143335 in internal units. This reserve threshold is separate from the zero-capacity warning and delayed B3 cutoff.
+
+### Empty-battery warning and cutoff
+
+At 0x42CF, remaining capacity at or below zero starts a warning. Each warning iteration increments the timer. At the reported 11.0592 MHz clock, 60 iterations × 1.137778 s ≈ **68.27 s** nominally.
+
+```mermaid
+flowchart TD
+    A["Remaining capacity ≤ 0"] --> B["Display 0% and set B6"]
+    B --> C["Increment warning timer"]
+    C --> D{"60 iterations reached?"}
+    D -->|No| E{"Capacity above zero on next check?"}
+    E -->|Yes| F["Clear B6 and reset timer"]
+    E -->|No| C
+    D -->|Yes| G["Set B3 and clear B6"]
+    G --> H["Set RAM 0x65.5 and send zero to 0x5072"]
+```
+
+**Cycling the ignition can restore the cutoff.** Standby clears the B3 output while the latch remains in RAM. Driving entry tests the latch at 0x304C. Charging clears the latch at 0x451B. Retention across complete power loss is unconfirmed.
+
+```mermaid
+stateDiagram-v2
+    state "Driving, cutoff latched and B3 set" as Cut
+    state "Standby, cutoff latched and B3 clear" as Park
+    state "Charging, latch clear" as Charge
+    Cut --> Park: Ignition off
+    Park --> Cut: Driving entry with latch set
+    Park --> Charge: Charging entry
+```
+
+### Standby and 12 V protection
+
+At ignition off, standby initialization (0x3165) clears B2 and B3, sends zero to 0x5072 and leaves B0 and B4 unchanged. It resets B6 and may activate it again below 80% traction battery state of charge (SOC). The controller remains powered to monitor voltage and run the parking timer.
+
+B4 is initialized at 0x16B7. Standby (0x3128) and charging (0x3354) use the same auxiliary voltage measurement that the service report at 0x3E86 prints under `12 volt battery`, supporting the channel identification and scaling.
+
+| Auxiliary voltage | B4 action during voltage check |
+|---|---|
+| Below 10.00 V | Clear |
+| 10.00 through 11.00 V inclusive | Keep previous value |
+| Above 11.00 V | Set |
+
+At standby entry, 0x318B–0x31BE selects the timeout using **traction battery SOC**. Durations assume the same 1.137778 s scheduler period as the warning timer.
+
+| SOC at entry | Timer constant | Iterations | Nominal hours |
+|---|---|---:|---:|
+| Below 21% | 0x00000C65 | 3,173 | 1.003 |
+| 21–40% | 0x000094C1 | 38,081 | 12.035 |
+| 41% or higher | 0x00025305 | 152,325 | 48.142 |
+
+On expiry, the countdown at 0x31EB clears B4 and sets RAM 0x64 bit 7. The hardware effect of that shutdown-related bit remains unresolved.
+
 ## Supplementary address map (new control findings)
 
 | Address | Suggested label |
 |---|---|
 | 0x0C10 | Dense jump table dispatcher |
 | 0x0C46 | Sparse jump table dispatcher |
+| 0x16B7 | Initialize B4 |
 | 0x2A41 | Sample P3 inputs into RAM 0x60 |
 | 0x2AA9 | Advance cyclic scheduler |
 | 0x2B79 | State-2 sparse task jump table |
 | 0x2C55 | State-2 operating-mode check |
 | 0x2C74 | State-2 default task |
+| 0x2C80 | Signed reserve override of B2 |
 | 0x2D0A | Common state-2 output tail |
 | 0x2EF9 | Direction-control raw-bit logic |
 | 0x2F19 | Direction speed threshold comparison |
 | 0x2F2E | Above-threshold dense direction table |
+| 0x2F7A | Forward overspeed hysteresis |
 | 0x2FA8 | Low-count dense direction table |
 | 0x2FC6 / 0x2FDA | Clear / set direction bit |
 | 0x300B | Operating-state transition routine |
 | 0x3038 | Driving entry check |
+| 0x304C | Restore latched cutoff |
 | 0x3081 | Driving exit check |
 | 0x309E | State-0 dispatcher |
+| 0x3128 | Standby auxiliary voltage check |
 | 0x3165 | Standby-entry initialization |
+| 0x318B / 0x31EB | Select and count down parking timeout |
 | 0x32E0 | State-1 dispatcher |
+| 0x3354 | Charging auxiliary voltage check |
 | 0x3566 | Persistence scheduler |
 | 0x3697 / 0x4317 | Common state-2 processing (semantics partial) |
+| 0x42CF | Empty-battery warning and cutoff |
+| 0x451B | Clear cutoff latch on charging entry |
 | 0x472A / 0x4798 | End-of-driving processing (battery-related inference) |
+| 0x5072 | Additional output control |
 | 0x572A | Read P3.7 input |
 | 0x5744 | Read P3 with selected bits forced high |
+| 0x575D | Serialize output bytes |
 
 | RAM address | Supplementary meaning |
 |---|---|
@@ -565,7 +659,9 @@ The project owner reports having operated the Citi-Jet 6 successfully with an or
 | 0x5F | Secondary save scheduler |
 | 0x60 | P3 input snapshot with bits 0, 1, 4 forced high |
 | 0x62–0x64 | Serial output bytes |
+| 0x64 bit 7 | Parking timeout shutdown indication |
 | 0x65 bits 0–1 | Operating state |
+| 0x65 bit 5 | Empty-battery cutoff latch |
 | 0x65 bit 7 | State-entry marker |
 | 0x71 | Capacity-like display byte |
 | 0x73–0x74 | Signed measurement used in state transitions (units unverified) |
@@ -685,6 +781,7 @@ The 8051 uses separate upper indirect RAM and SFR spaces. For example, indirect 
 ### 6. Open investigation tasks
 
 - [ ] If available, obtain exact Buddy Citi-Jet 6 firmware and compare the speed, display and EEPROM routines. The owner previously used an original Citi-Jet 5 controller successfully.
+- [ ] Trace B0/B2/B3/B4/B6 to the drivers and verify polarity. Check latch restoration, charging reset and parking expiry on isolated hardware.
 - [ ] Establish reset/bootstrap behavior and validated instruction boundaries.
 - [ ] Resolve the factor-of-two speed/odometer scaling ambiguity using a timed test.
 - [ ] Confirm JP1 signal connection to MCU P3.4 and any input conditioning.
