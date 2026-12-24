@@ -13,6 +13,7 @@ typedef struct
 
 void Speedometer_Init(void);
 void Speedometer_Process(void);
+bool Speedometer_WindowReady(void);
 bool Speedometer_AllowsDirectionChange(void);
 HAL_StatusTypeDef Speedometer_GetLatest(SpeedometerSample *sample);
 HAL_StatusTypeDef Speedometer_Read(SpeedometerSample *sample);

@@ -9,6 +9,78 @@ approach, known PCB issues, and firmware-reference notes.
 See the [manual bench checklist](MANUAL_TESTS.md) for reverse buzzer, display,
 relay contact and charge-pump checks.
 
+## Troubleshooting a car that will not drive
+
+Connect to the **controller UART at 115200 baud**. Send `status` with the
+symptom present, before cycling the key. Save the complete reply. Use
+`faults` for the shorter explanation without the I/O table. Both commands
+are read-only snapshots. They do not clear faults or record a history.
+
+For example, after unplugging a charger with the ignition still on, the
+first part of a report may look like this:
+
+```text
+State: RESTART REQUIRED    Drive: BLOCKED
+Ignition: ON    Charger permission: PRESENT    Standby: YES
+Requested: FORWARD    K1 pin: FORWARD    K3 cutoff pin: ON
+[BLOCK] Restart latch: switch ignition OFF with charger permission present, then ON.
++72 V: UNKNOWN (no direct measurement)    Charging current: UNKNOWN
+```
+
+| Report | How to interpret it |
+| --- | --- |
+| `[BLOCK]` | A known software interlock is preventing drive. Check every listed reason. PB12 HIGH means ignition off. PB15 HIGH means drive permission is absent, including an unplugged or failed permission wire. |
+| `[HOLD]` | A direction request is waiting for the initial speed window or for speed pulses to fall. K1 may still be in the previous direction. |
+| `[FAULT]` | A monitored discrepancy or failed operation. Relay output disagreements, failed panel transfers, unusable flash and failed ADC conversions are reported separately. |
+| `[WARN]` | A reading or record needs inspection. An abnormal 12 V sense input or unmatched EEPROM records do not by themselves establish a drive block. |
+| `UNKNOWN` | Missing evidence or an unexplained combination. Save the I/O table. Do not treat unknown inputs as zero or infer that the vehicle is safe to drive. |
+
+`NO KNOWN SOFTWARE BLOCK` means the current interlocks allow the motor
+controller circuit. The CC has no contact feedback and cannot confirm motor
+operation. A missing +72 V supply can prevent driving but the current CC
+has no direct traction voltage measurement. PB5 is a switched pedal signal.
+PA4 measures a separate 12 V sense line at J4 pin 11. The estimate assumes
+R92 = 100 kOhm, R96 = 10 kOhm and a 3.3 V reference. Verify those values
+against the board revision. Charger permission does not measure charging
+current. Neither a low speed count nor a relay pin proves the car is stopped.
+
+The table reports actual digital levels and ADC counts. Active-low inputs
+can read LOW when asserted. Output levels are pin readbacks. PWM is listed
+as configured because a scope is needed to verify its waveform. The display
+error mask is decoded in the instrument panel section. CC record checks
+use the loaded snapshot. Run `eeprom sync status` for a fresh comparison
+with the display EEPROM.
+
+### Required when adding a state, fault or I/O
+
+**Include the diagnostic in the STM32 firmware in the same change.** A
+bench script or README entry alone will not help a technician using only
+the controller console.
+
+1. Capture the symptom, board and firmware revision, key and charger state,
+   full `status` output and what changed before the fault. Reproduce on the
+   isolated bench where possible.
+2. Expose measured evidence from the owning module. Register new I/O in
+   `src/pinout.c` so it appears in the table. Include port support, polarity,
+   units and invalid or unavailable readings. Keep an unmeasured condition
+   `UNKNOWN` until there is an independent way to distinguish it.
+3. Extend the snapshot and shared diagnosis in `src/status.c` for both
+   commands. Give the observed reason, drive impact and a practical next
+   check. Preserve simultaneous blockers. Keep drive decisions in the
+   drive logic. A diagnostic report must never authorize motion.
+4. Add normal, affected and recovery cases to `tests/status/test_status.c`
+   and, for jig-accessible states, `tests/test_status_bench.py`. Add physical
+   observations to [MANUAL_TESTS.md](MANUAL_TESTS.md). Update this table.
+
+Run the host diagnosis checks and then the isolated hardware checks:
+
+```sh
+cc -std=c11 -Wall -Wextra -Werror -I tests/status -I src \
+  tests/status/test_status.c src/status.c src/drive.c -o /tmp/test-status
+/tmp/test-status
+.venv/bin/python -m pytest -v -s tests/test_status_bench.py
+```
+
 ## Development build
 
 The `firmware` environment is the only build and upload target. Application

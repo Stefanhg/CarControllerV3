@@ -51,18 +51,20 @@ PinoutStatus Pinout_ReadAnalog(const char *name, uint16_t *value)
     channel.Channel = entry->adc_channel;
     channel.Rank = ADC_RANK_CHANNEL_NUMBER;
     channel.SamplingTime = ADC_SAMPLINGTIME_COMMON_1;
-    if (HAL_ADC_ConfigChannel(&adc, &channel) != HAL_OK ||
-        HAL_ADC_Start(&adc) != HAL_OK)
-    {
+    if (HAL_ADC_ConfigChannel(&adc, &channel) != HAL_OK)
         return PINOUT_HARDWARE_ERROR;
-    }
 
-    if (HAL_ADC_PollForConversion(&adc, 10U) != HAL_OK)
-    {
-        (void)HAL_ADC_Stop(&adc);
-        return PINOUT_HARDWARE_ERROR;
-    }
+    bool ok = HAL_ADC_Start(&adc) == HAL_OK &&
+              HAL_ADC_PollForConversion(&adc, 10U) == HAL_OK;
+    if (ok)
+        *value = (uint16_t)HAL_ADC_GetValue(&adc);
+    if (HAL_ADC_Stop(&adc) != HAL_OK)
+        ok = false;
 
-    *value = (uint16_t)HAL_ADC_GetValue(&adc);
-    return (HAL_ADC_Stop(&adc) == HAL_OK) ? PINOUT_OK : PINOUT_HARDWARE_ERROR;
+    // Fixed sequencing adds channels cumulatively. Leave no stale rank
+    // for the next single-channel read, even after a timeout.
+    channel.Rank = ADC_RANK_NONE;
+    if (HAL_ADC_ConfigChannel(&adc, &channel) != HAL_OK)
+        ok = false;
+    return ok ? PINOUT_OK : PINOUT_HARDWARE_ERROR;
 }

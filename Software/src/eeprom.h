@@ -4,6 +4,11 @@
 #include <stdint.h>
 
 enum { EEPROM_SHARED = 256, EEPROM_SIZE = 512 };
+typedef enum {
+    EEPROM_UNSYNCED, EEPROM_CORRUPT, EEPROM_RECORD_ISSUE, EEPROM_VALID
+} EEPROMHealth;
+EEPROMHealth EEPROM_GetHealth(void);
+
 void EEPROM_Init(void);
 void EEPROM_Process(void);
 bool EEPROM_Write(uint16_t address, const void *data, uint16_t size);

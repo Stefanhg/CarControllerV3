@@ -67,6 +67,11 @@ void HAL_GPIO_EXTI_Falling_Callback(uint16_t pin)
     }
 }
 
+bool Speedometer_WindowReady(void)
+{
+    return samples == DIRECTION_WINDOW;
+}
+
 bool Speedometer_AllowsDirectionChange(void)
 {
     return can_change;

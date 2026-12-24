@@ -1,3 +1,7 @@
+#include "drive.h"
+#include "display.h"
+#include "eeprom.h"
+#include "status.h"
 #include "command_interface.h"
 #include "pinout.h"
 #include "speedometer.h"
@@ -83,6 +87,22 @@ PinoutStatus Pinout_SetMode(const char *name, PinoutMode mode)
     return PINOUT_NOT_FOUND;
 }
 
+void Drive_Process(bool allowed) { (void)allowed; }
+bool Drive_InStandby(void) { return false; }
+bool Drive_ReverseBuzzerEnabled(void) { return true; }
+void Drive_SetReverseBuzzer(bool enabled) { (void)enabled; }
+void EEPROM_Command(char *args, void (*send)(const char *)) { (void)args; (void)send; }
+const char *Display_Command(const char *cmd, const char *args)
+{
+    (void)cmd;
+    (void)args;
+    return NULL;
+}
+void Status_Print(void (*send)(const char *), bool include_io)
+{
+    send(include_io ? "full report\r\n" : "short report\r\n");
+}
+
 static void check_command(const char *command, const char *expected)
 {
     input = command;
@@ -99,6 +119,9 @@ int main(void)
 {
     assert(CommandInterface_Init() == HAL_OK);
     Speedometer_Init();
+    check_command("status\n", "\r\nfull report\r\n> ");
+    check_command("faults\n", "\r\nshort report\r\n> ");
+    check_command("faults clear\n", "\r\nERR usage: status or faults\r\n> ");
     check_command("speed\n", "\r\nERR speedometer sample not ready\r\n> ");
     for (unsigned i = 0; i < 10U; ++i)
     {

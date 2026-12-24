@@ -274,3 +274,8 @@ void Display_LoadCounters(bool have_odo, uint32_t odo, bool have_trip, uint16_t 
     else
         put(TRIP, 0, 0, 0, 0);
 }
+
+DisplayHealth Display_GetHealth(void)
+{
+    return (DisplayHealth){ready, dirty, failed};
+}

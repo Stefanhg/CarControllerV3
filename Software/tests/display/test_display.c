@@ -149,9 +149,11 @@ int main(void)
     assert(strstr(Display_Command("display", "live 0"), "ERR"));
     missing = true;
     send("display", "refresh");
+    assert(Display_GetHealth().ready && Display_GetHealth().failed == 8);
     assert(strstr(Display_Command("display", NULL), "failed=0x08"));
     missing = false;
     run(1100);
+    assert(Display_GetHealth().failed == 0 && Display_GetHealth().pending == 0);
     assert(strstr(Display_Command("display", NULL), "failed=0x00"));
     missing = true;
     ignition = false;

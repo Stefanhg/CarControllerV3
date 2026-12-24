@@ -1,3 +1,4 @@
+#include "status.h"
 #include "eeprom.h"
 #include "drive.h"
 #include "display.h"
@@ -24,6 +25,14 @@ static void transmit_text(const char *text)
 {
     (void)HAL_UART_Transmit(&uart, (uint8_t *)text, (uint16_t)strlen(text),
                             HAL_MAX_DELAY);
+}
+
+static void send_status_line(const char *text)
+{
+    transmit_text(text);
+    // Keep servicing the ignition, charger and direction during a long report.
+    Speedometer_Process();
+    Drive_Process(Speedometer_AllowsDirectionChange());
 }
 
 static void print_prompt(void)
@@ -87,6 +96,8 @@ static void report_pinout_status(PinoutStatus status)
 static void command_help(void)
 {
     transmit_text("Commands:\r\n"
+                  "  status               car overview, faults and I/O snapshot\r\n"
+                  "  faults               drive blockers and faults only\r\n"
                   "  help                 show commands\r\n"
                   "  eeprom sync status|from_cc|from_display  compare or select source\r\n"
                   "  eeprom read|write [cc|display] <hex addr> [count|AA,BB]\r\n"
@@ -270,6 +281,13 @@ static void process_command(char *input)
     if (strcmp(command, "help") == 0)
     {
         command_help();
+    }
+    else if (!strcmp(command, "status") || !strcmp(command, "faults"))
+    {
+        if (strtok_r(NULL, " \t", &save))
+            transmit_text("ERR usage: status or faults\r\n");
+        else
+            Status_Print(send_status_line, !strcmp(command, "status"));
     }
     else if (strcmp(command, "eeprom") == 0)
     {

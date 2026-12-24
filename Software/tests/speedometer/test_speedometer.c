@@ -128,12 +128,14 @@ int main(void)
     {
         tick += 71;
         Speedometer_Process();
+        assert(!Speedometer_WindowReady());
         assert(!Speedometer_AllowsDirectionChange());
     }
     for (unsigned i = 0; i < 47; ++i)
         HAL_GPIO_EXTI_Falling_Callback(GPIO_PIN_3);
     tick += 71;
     Speedometer_Process();
+    assert(Speedometer_WindowReady());
     assert(Speedometer_AllowsDirectionChange());
     HAL_GPIO_EXTI_Falling_Callback(GPIO_PIN_3);
     for (unsigned i = 0; i < 15; ++i)

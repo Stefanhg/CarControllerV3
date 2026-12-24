@@ -130,11 +130,27 @@ bool EEPROM_Sync_to_display(void)
 
 typedef void (*Output)(const char *);
 
+static const unsigned offsets[] = {0, 5, 8, 16};
+
+EEPROMHealth EEPROM_GetHealth(void)
+{
+    if (state == STORE_EMPTY)
+        return EEPROM_UNSYNCED;
+    if (state != STORE_VALID)
+        return EEPROM_CORRUPT;
+    for (unsigned i = 0; i < sizeof offsets / sizeof offsets[0]; ++i)
+    {
+        uint32_t value;
+        if (record(cc + offsets[i], i == 1 ? 3 : 5, &value) != MATCH)
+            return EEPROM_RECORD_ISSUE;
+    }
+    return EEPROM_VALID;
+}
+
 static void report_records(Output send, const char *name, const uint8_t *data)
 {
     static const char *const labels[] = {"invalid", "low-only", "high-only", "match", "conflict"};
-    static const unsigned offsets[] = {0, 5, 8, 16};
-    for (unsigned i = 0; i < 4; ++i)
+    for (unsigned i = 0; i < sizeof offsets / sizeof offsets[0]; ++i)
     {
         uint32_t value;
         int result = record(data + offsets[i], i == 1 ? 3 : 5, &value);

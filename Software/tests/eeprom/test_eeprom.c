@@ -92,6 +92,7 @@ int main(void)
     tick += 2000;
     EEPROM_Process();
     check("sync status", "unsynced");
+    assert(EEPROM_GetHealth() == EEPROM_UNSYNCED);
     check("sync from_cc", "ERR");
     assert(!writes && !programs);
     const uint8_t records[] = {0,1,0xe2,0x40,0xdd,0,42,214};
@@ -102,6 +103,7 @@ int main(void)
     EEPROM_Process();
     assert(have_odo && odo == 123456 && have_trip && trip == 42 && !writes);
     check("sync status", "high-only");
+    assert(EEPROM_GetHealth() == EEPROM_RECORD_ISSUE);
     check("read 0 5", "00,01,E2,40,00");
     check("write cc 100 01,02", "OK");
     check("write 20 AA,bb", "OK");
@@ -153,6 +155,12 @@ int main(void)
     EEPROM_Init();
     EEPROM_Process();
     check("sync status", "cc=corrupt");
+    assert(EEPROM_GetHealth() == EEPROM_CORRUPT);
     check("sync from_cc", "ERR");
     check("sync from_display", "OK synced display -> cc");
+    memcpy(panel, records, 8);
+    memset(panel + 8, 0, 13);
+    memcpy(panel + 128, panel, 21);
+    check("sync from_display", "OK");
+    assert(EEPROM_GetHealth() == EEPROM_VALID);
 }
