@@ -1,0 +1,4 @@
+1. PCB and SCH out of sync..
+2. Q1 seems to be turned on always, casing R8 to be forced low
+3. No power contorl to disable display power, is very power hungry
+

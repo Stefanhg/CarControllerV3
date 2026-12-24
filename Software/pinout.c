@@ -1,0 +1,64 @@
+//* Pinout configuration for the Car Controller V3 */
+
+GPIO1_ANA_MOD = PC6
+GPIO2_ANA_MOD = PC7
+GPIO3_ANA_MOD = PC8
+GPIO4_ANA_MOD = PC9
+GPIO5_ANA_MOD = PC10
+
+// ANalog signals
+LDR_SENSOR_ADC = PA1
+NTC_ADC = PA2
+12V_SENSE_ADC = PA4
+
+// Analog Expand module
+IOPIN1 = PA5
+IOPIN2 = PA6
+IOPIN3 = PA7
+IOPIN4 = PA8
+IOPIN5 = PA9
+
+// Various INPUT Digital signals
+SPEEDOMETER_SIG = PA3
+TRIP_BUTTON_SIG = PB3
+REV_SIG = PB4
+ACCELERATOR_SWITCH_SIG = PB5
+IGNITION_ON_SIG = PB12
+CHARGER_STOP_SIG = PB15
+
+// Various OUTPUT Digital signals
+DCDC_EN = PB13
+CAN_STANDBY = PB14
+
+RELAY_K1 = PD6 // Forward/reverse
+RELAY_K2 = PD5 // K2 unused
+RELAY_K3 = PD4 // Motor controller on/off
+RELAY_K4 = PD3 // CUT-oFF relay (Capacity = 0%, speed>100km/h)
+RELAY_K5 = PD2  // 12V relay, always on
+
+
+
+
+
+
+
+// DIgital BUS
+I2C_ADDR_SEL_2 = PB1
+I2C_ADDR_SEL_1 = PB2
+
+UART_TX = PB6
+UART_RX = PB7
+
+I2C_SCL_1 = PB8
+I2C_SDA_1 = PB9
+
+I2C_SCL_2 = PB10
+I2C_SDA_2 = PB11
+
+CAN_RX_MUC = PD0
+CAN_TX_MUC = PD1
+
+
+// PWM signals
+BUZZER_PWM = PB0
+MCU_PWM_CHG_PMP = PC14
