@@ -92,6 +92,7 @@ static void command_help(void)
                   "  eeprom read|write [cc|display] <hex addr> [count|AA,BB]\r\n"
                   "  display [demo|live <pulses/km>|refresh]  panel status or control\r\n"
                   "  S50 E1 T6789 B75 O12345 C2,3 C0,2 x X  panel commands, one per line\r\n"
+                  "  buzzer reverse [on|off]  query or set reverse warning until reset\r\n"
                   "  standby              show charger interlock state\r\n"
                   "  list                 show available pin names\r\n"
                   "  read <pin>           read digital level or raw ADC count\r\n"
@@ -273,6 +274,22 @@ static void process_command(char *input)
     else if (strcmp(command, "eeprom") == 0)
     {
         EEPROM_Command(arguments, transmit_text);
+    }
+    else if (strcmp(command, "buzzer") == 0)
+    {
+        char *mode = strtok_r(NULL, " \t", &save);
+        char *value = strtok_r(NULL, " \t", &save);
+        if (!mode || strcmp(mode, "reverse") != 0 ||
+            (value && strcmp(value, "on") != 0 && strcmp(value, "off") != 0) ||
+            strtok_r(NULL, " \t", &save))
+        {
+            transmit_text("ERR usage: buzzer reverse [on|off]\r\n");
+            return;
+        }
+        if (value)
+            Drive_SetReverseBuzzer(strcmp(value, "on") == 0);
+        transmit_text(Drive_ReverseBuzzerEnabled() ? "buzzer reverse=on\r\n"
+                                                  : "buzzer reverse=off\r\n");
     }
     else if (strcmp(command, "standby") == 0)
     {

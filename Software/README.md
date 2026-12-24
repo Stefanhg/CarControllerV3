@@ -6,6 +6,9 @@ definition in `boards/nucleo_c092rc.json`.
 See the repository's [project documentation](../docs/README.md) for the testing
 approach, known PCB issues, and firmware-reference notes.
 
+See the [manual bench checklist](MANUAL_TESTS.md) for reverse buzzer, display,
+relay contact and charge-pump checks.
+
 ## Development build
 
 The `firmware` environment is the only build and upload target. Application

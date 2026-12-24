@@ -1,5 +1,10 @@
 #include "pinout_internal.h"
 
+static bool buzzer_pin(const PinEntry *entry)
+{
+    return entry->info.port == GPIOB && entry->info.pin == GPIO_PIN_0;
+}
+
 static bool display_selector(const PinEntry *entry)
 {
     return entry->info.port == GPIOB &&
@@ -40,11 +45,13 @@ PinoutStatus Pinout_GpioInit(void)
         }
         else if (entry->info.kind == PINOUT_DIGITAL_OUTPUT)
         {
-            // Preload the NC motor cutoff before enabling output mode.
+            // Preload K3 cutoff and inactive levels before enabling output mode.
             bool cutoff = entry->info.port == GPIOD && entry->info.pin == GPIO_PIN_4;
             HAL_GPIO_WritePin(entry->info.port, entry->info.pin,
-                              (cutoff || display_selector(entry)) ? GPIO_PIN_SET : GPIO_PIN_RESET);
-            mode = GPIO_MODE_OUTPUT_PP;
+                              (cutoff || buzzer_pin(entry) || display_selector(entry)) ? GPIO_PIN_SET : GPIO_PIN_RESET);
+            // J6-9 is the return for a 5 V buzzer. Release PB0 when idle
+            // instead of driving it to 3.3 V. Keep the FT_a pin unpulled.
+            mode = buzzer_pin(entry) ? GPIO_MODE_OUTPUT_OD : GPIO_MODE_OUTPUT_PP;
         }
 
         configure_gpio(entry, mode);
@@ -123,7 +130,7 @@ PinoutStatus Pinout_WriteDigital(const char *name, bool value)
     {
         return PINOUT_NOT_FOUND;
     }
-    if (display_selector(entry))
+    if (display_selector(entry) || buzzer_pin(entry))
     {
         return PINOUT_WRONG_MODE;
     }
