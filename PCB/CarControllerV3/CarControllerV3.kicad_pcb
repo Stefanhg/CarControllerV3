@@ -16947,7 +16947,7 @@
 		(uuid "5620e27a-1efb-438d-a298-db0e266aa3ca")
 		(at 103.9 57.35 -90)
 		(property "Reference" "F1"
-			(at 0 -3.45 270)
+			(at 0 -3.45 90)
 			(layer "F.SilkS")
 			(uuid "6d428ea1-225a-4bc2-8bcf-b2f9e0dac7f5")
 			(effects
@@ -16958,7 +16958,7 @@
 			)
 		)
 		(property "Value" "1A"
-			(at -1.75 -3.7 270)
+			(at -1.75 -3.7 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "111b0dce-4f22-497a-a484-b2fb380998f5")
@@ -16970,7 +16970,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fcf3f0ca-602c-4c11-8ff5-3205b293404a")
@@ -16981,7 +16981,7 @@
 			)
 		)
 		(property "Description" "1A 125 V AC 125 V DC Fuse Board Mount (Cartridge Style Excluded) Requires Holder, Surface Mount 2-SMD, Square End Block with Holder"
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "920e864f-06e9-455c-862a-ebfa1c393afe")
@@ -17091,7 +17091,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -4.865 2.515)
@@ -21999,7 +21999,7 @@
 				(pins "1" "2" "3" "4")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 3.4 1.253)
@@ -30616,7 +30616,7 @@
 				(pins "1" "2" "3" "4")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 3.4 1.253)
@@ -37585,7 +37585,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 4.865 -2.515)

@@ -762,7 +762,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "457e2cf7-c18f-4e07-a23d-e6728827d657")
 		(property "Reference" "H7"
 			(at 138.43 182.626 0)
@@ -784,7 +784,7 @@
 				)
 			)
 		)
-		(property "Footprint" "holes:Hole PTH M3.2x6.2mm"
+		(property "Footprint" "footprints:3.2mm_plated"
 			(at 138.43 185.42 0)
 			(hide yes)
 			(show_name no)
